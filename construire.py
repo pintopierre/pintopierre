@@ -7,6 +7,8 @@ from pathlib import Path
 
 from PIL import Image
 
+from videos import numero
+
 R = Path(__file__).parent
 OUT = R / "public"
 FB = "https://www.facebook.com/PierrePinto68/"
@@ -89,6 +91,12 @@ def video(a):
     if m:
         return a["lien"]
     return f'https://www.facebook.com/PierrePinto68/videos/{a["video"]}/' if a.get("video") else ""
+
+
+def fichier_video(a):
+    """Nom du fichier vidéo hébergé sur le site, s'il a été copié (voir videos.py)."""
+    n = numero(a)
+    return f"{n}.mp4" if n and (R / "videos" / f"{n}.mp4").exists() else ""
 
 
 LECTURE = '<span class="lecture" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span>'
@@ -207,6 +215,8 @@ def main():
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(R / "static", OUT / "static")
     shutil.copytree(R / "data/photos", OUT / "photos", ignore=shutil.ignore_patterns(".gitkeep"))
+    if (R / "videos").exists():
+        shutil.copytree(R / "videos", OUT / "videos", ignore=shutil.ignore_patterns("*.brut"))
     for a in arts:
         if a.get("photo"):
             vignette(a)
@@ -259,7 +269,7 @@ def main():
         if vid:
             w, h = Image.open(R / "data/photos" / a["photo"]).size if a.get("photo") else (720, 1280)
             fond = f'<img src="../../photos/{e(a["photo"])}" alt="">' if a.get("photo") else ""
-            img = f'<div class="video{" haute" if h > w * 1.1 else ""}" style="aspect-ratio:{w}/{h};--r:{w / h:.3f}"><button type="button" data-video="{e(vid)}">{fond}{LECTURE}<span class="dire">Lire la vidéo</span></button></div>'
+            img = f'<div class="video{" haute" if h > w * 1.1 else ""}" style="aspect-ratio:{w}/{h};--r:{w / h:.3f}"><button type="button" {f"""data-fichier="../../videos/{fichier_video(a)}\"""" if fichier_video(a) else f"""data-video="{e(vid)}\""""}>{fond}{LECTURE}<span class="dire">Lire la vidéo</span></button></div>'
         lien, nom = (a["lien"], "Voir la publication sur Facebook" if a["source"] == "facebook" else "Voir la vidéo sur Facebook") if a.get("lien") else (FB, "Voir ma Page Facebook")
         lieux = [l for l in (a.get("etape") or {}).get("lieux", []) if l in CIRCO]
         lieux = f'<div class="lieux">{"".join(f"""<a href="../../sur-le-terrain/#{slug(l)}">{e(l)} sur la carte</a>""" for l in lieux)}</div>' if lieux else ""

@@ -36,6 +36,14 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || { git commit -m "Nouveaux articles depuis Facebook" && git push; }
+      - name: Préparer les vidéos
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          python videos.py
       - run: python construire.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

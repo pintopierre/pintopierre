@@ -5,8 +5,10 @@ addEventListener('DOMContentLoaded',()=>{
   menu?.addEventListener('click',()=>{menu.setAttribute('aria-expanded',nav.classList.toggle('ouvert'))});
   nav?.addEventListener('click',()=>{nav.classList.remove('ouvert');menu.setAttribute('aria-expanded',false)});
 
-  // Vidéos : le lecteur Facebook ne se charge qu'au clic
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-video]');if(!b)return;
+  // Vidéos : fichier du site si possible, sinon lecteur Facebook chargé au clic
+  document.addEventListener('click',e=>{
+    const n=e.target.closest('[data-fichier]');if(n){const v=document.createElement('video');v.src=n.dataset.fichier;v.controls=true;v.autoplay=true;v.playsInline=true;v.poster=n.querySelector('img')?.src||'';n.replaceWith(v);v.play().catch(()=>{});return}
+    const b=e.target.closest('[data-video]');if(!b)return;
     const f=document.createElement('iframe');f.title='Vidéo Facebook';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
     f.src='https://www.facebook.com/plugins/video.php?show_text=false&autoplay=true&width='+Math.round(b.clientWidth)+'&href='+encodeURIComponent(b.dataset.video);b.replaceWith(f)});
 
