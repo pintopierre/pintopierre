@@ -298,7 +298,7 @@ def main():
     nombre = Counter(a["theme"] for a in arts)
     boutons = "".join(f'<button type="button" class="puce" data-t="{e(t)}" aria-pressed="{str(t == "Tout").lower()}">{e(t)} ({nombre[t] or len(arts)})</button>' for t in themes)
     ecrire("actualites/index.html", page("Actualités | Pierre Pinto", "Toutes les actualités de Pierre Pinto.",
-           f'<main id="contenu"><div class="bandeau" style="background-image:url(../static/paysages/habsheim.jpg)"><div class="in"><h1>Actualités</h1></div></div><div class="bande haut"><div class="in"><div class="filtres" id="themes" role="group" aria-label="Filtrer les actualités">{boutons}<input id="cherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les actualités"></div>'
+           f'<main id="contenu"><div class="bandeau" style="background-image:url(../static/paysages/reunion.jpg);background-position:50% 47%"><div class="in"><h1>Actualités</h1></div></div><div class="bande haut"><div class="in"><div class="filtres" id="themes" role="group" aria-label="Filtrer les actualités">{boutons}<input id="cherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les actualités"></div>'
            f'<div id="national" hidden>{campagne("../")}</div><div class="grille" id="toutes">{"".join(carte_article(a, "../") for a in arts)}</div><p class="rien" id="rien" hidden>Aucune actualité ne correspond à cette recherche.</p><div class="centre"><button type="button" class="btn vide" id="plus" hidden style="background:none;border:0;font:600 17px Figtree,sans-serif;cursor:pointer">Afficher plus</button></div></div></div></main>', "../", "actualites/"))
 
     # Présidentielle
