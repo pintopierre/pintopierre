@@ -3,63 +3,229 @@
   "titre": "Conseil municipal",
   "intro": "Élu d’opposition à Mulhouse depuis mars 2026, avec Christelle Ritz et Céline Réant, au sein du groupe Rassemblement Pour Mulhouse. Je siège aux commissions des finances et Vibrer.",
   "sujet": "Nos votes",
-  "photo": "cm.jpg", "alt": "Pierre Pinto intervient au conseil municipal de Mulhouse",
+  "photo": "cm.jpg",
+  "alt": "Pierre Pinto intervient au conseil municipal de Mulhouse",
   "recherche": "conseil municipal",
   "seances": [
-   {"date": "2026-12-10", "resume": "2026-12-11-retour-sur-le-conseil-municipal-de-mulhouse-du",
+   {
+    "date": "2026-12-10",
+    "resume": "2026-12-11-retour-sur-le-conseil-municipal-de-mulhouse-du",
     "interventions": [
-     {"titre": "Budget 2027 : pas de hausse de la taxe foncière", "texte": "Lors du débat d’orientations budgétaires, j’ai demandé une gestion rigoureuse, sans hausse de la taxe foncière ni sacrifice des priorités du quotidien. La majorité refuse de s’engager sur la durée du mandat.", "article": "2026-12-17-les-mulhousiens-n-ont-pas-a-payer-deux"},
-     {"titre": "Stationnement et état des parkings souterrains", "texte": "J’ai interpellé la majorité sur les tarifs et l’état de nos parkings. Toujours aucune date pour les travaux du parking des Maréchaux.", "article": "2026-12-16-stationnement-trop-cher-parkings-degrades-frequentation-en-baisse"}],
-    "pour": ["La rénovation et l’extension de l’école maternelle Charles Perrault", "Le soutien aux projets éducatifs de nos écoles", "Le développement du handisport", "Le soutien aux associations de santé", "Le soutien aux clubs sportifs et à leurs équipements", "Le carnaval de Mulhouse et nos traditions"],
-    "contre": ["La convention pluriannuelle avec la HEAR, après des actions visant les forces de l’ordre"]},
-   {"date": "2026-11-06", "resume": "2026-11-07-conseil-municipal-de-mulhouse-06-11-2026",
+     {
+      "titre": "Budget 2027 : pas de hausse de la taxe foncière",
+      "texte": "Lors du débat d’orientations budgétaires, j’ai demandé une gestion rigoureuse, sans hausse de la taxe foncière ni sacrifice des priorités du quotidien. La majorité refuse de s’engager sur la durée du mandat.",
+      "article": "2026-12-17-les-mulhousiens-n-ont-pas-a-payer-deux"
+     },
+     {
+      "titre": "Stationnement et état des parkings souterrains",
+      "texte": "J’ai interpellé la majorité sur les tarifs et l’état de nos parkings. Toujours aucune date pour les travaux du parking des Maréchaux.",
+      "article": "2026-12-16-stationnement-trop-cher-parkings-degrades-frequentation-en-baisse"
+     }
+    ],
+    "pour": [
+     "La rénovation et l’extension de l’école maternelle Charles Perrault",
+     "Le soutien aux projets éducatifs de nos écoles",
+     "Le développement du handisport",
+     "Le soutien aux associations de santé",
+     "Le soutien aux clubs sportifs et à leurs équipements",
+     "Le carnaval de Mulhouse et nos traditions"
+    ],
+    "contre": [
+     "La convention pluriannuelle avec la HEAR, après des actions visant les forces de l’ordre"
+    ]
+   },
+   {
+    "date": "2026-11-06",
+    "resume": "2026-11-07-conseil-municipal-de-mulhouse-06-11-2026",
     "note": "Notre groupe a quitté la séance pour protester contre la réécriture d’un vœu pendant plus de 45 minutes.",
     "interventions": [
-     {"titre": "Six mois de parkings gratuits en soirée", "texte": "Nous avons proposé la gratuité de quatre parkings les jeudis, vendredis et samedis soirs, pendant six mois. Le maire a refusé et renvoie à un plan d’action en 2027.", "article": "2026-11-14-conseil-municipal-de-mulhouse"},
-     {"titre": "Un marché de Noël construit avec les commerçants", "texte": "J’ai relayé les inquiétudes des professionnels : refus de chalets, emplacements réduits, manque de concertation.", "article": "2026-11-10-conseil-municipal-de-mulhouse"},
-     {"titre": "Zone Mer Rouge : des actions et un calendrier", "texte": "Bâtiments dégradés, poids lourds, stationnement : j’ai demandé un calendrier précis pour ce secteur de 130 entreprises et 1 500 emplois. Aucune échéance n’a été donnée.", "article": "2026-11-08-conseil-municipal-de-mulhouse"}],
-    "pour": ["La lutte contre les violences intrafamiliales et faites aux femmes", "La protection et la valorisation des arbres", "Le renforcement des animations du marché de Noël", "La mission sur l’avenir des tours Plein Ciel, que nous avions demandée", "L’accompagnement des sportifs de haut niveau"]},
-   {"date": "2026-09-24", "resume": "2026-09-25-conseil-municipal-de-mulhouse-24-09-2026",
+     {
+      "titre": "Six mois de parkings gratuits en soirée",
+      "texte": "Nous avons proposé la gratuité de quatre parkings les jeudis, vendredis et samedis soirs, pendant six mois. Le maire a refusé et renvoie à un plan d’action en 2027.",
+      "article": "2026-11-14-conseil-municipal-de-mulhouse"
+     },
+     {
+      "titre": "Un marché de Noël construit avec les commerçants",
+      "texte": "J’ai relayé les inquiétudes des professionnels : refus de chalets, emplacements réduits, manque de concertation.",
+      "article": "2026-11-10-conseil-municipal-de-mulhouse"
+     },
+     {
+      "titre": "Zone Mer Rouge : des actions et un calendrier",
+      "texte": "Bâtiments dégradés, poids lourds, stationnement : j’ai demandé un calendrier précis pour ce secteur de 130 entreprises et 1 500 emplois. Aucune échéance n’a été donnée.",
+      "article": "2026-11-08-conseil-municipal-de-mulhouse"
+     }
+    ],
+    "pour": [
+     "La lutte contre les violences intrafamiliales et faites aux femmes",
+     "La protection et la valorisation des arbres",
+     "Le renforcement des animations du marché de Noël",
+     "La mission sur l’avenir des tours Plein Ciel, que nous avions demandée",
+     "L’accompagnement des sportifs de haut niveau"
+    ]
+   },
+   {
+    "date": "2026-09-24",
+    "resume": "2026-09-25-conseil-municipal-de-mulhouse-24-09-2026",
     "interventions": [
-     {"titre": "Non à la taxe sur les logements vacants", "texte": "Taxer ne construit pas et ne libère pas de terrains. Nous proposons de simplifier la construction et de faciliter la transformation des bureaux.", "article": "2026-09-28-au-conseil-municipal-de-mulhouse-nous-avons-vote"},
-     {"titre": "Vélos en libre-service : un vrai suivi du contrat", "texte": "Recharge, manipulation, redistribution : j’ai demandé un contrôle renforcé pour que le service fonctionne comme prévu.", "article": "2026-10-02-au-conseil-municipal-de-mulhouse-nous-avons-interroge"}],
-    "pour": ["Davantage de participation citoyenne", "Le partage des images de vidéoprotection avec la Police nationale et le Centre de supervision urbain"],
-    "abstention": ["Le budget supplémentaire 2026"],
-    "contre": ["La taxe sur les logements vacants", "Le vœu de jumelage entre Mulhouse et une collectivité palestinienne"]},
-   {"date": "2026-06-25", "resume": "2026-06-27-voici-quelques-uns-des-votes-de-notre-groupe",
+     {
+      "titre": "Non à la taxe sur les logements vacants",
+      "texte": "Taxer ne construit pas et ne libère pas de terrains. Nous proposons de simplifier la construction et de faciliter la transformation des bureaux.",
+      "article": "2026-09-28-au-conseil-municipal-de-mulhouse-nous-avons-vote"
+     },
+     {
+      "titre": "Vélos en libre-service : un vrai suivi du contrat",
+      "texte": "Recharge, manipulation, redistribution : j’ai demandé un contrôle renforcé pour que le service fonctionne comme prévu.",
+      "article": "2026-10-02-au-conseil-municipal-de-mulhouse-nous-avons-interroge"
+     }
+    ],
+    "pour": [
+     "Davantage de participation citoyenne",
+     "Le partage des images de vidéoprotection avec la Police nationale et le Centre de supervision urbain"
+    ],
+    "abstention": [
+     "Le budget supplémentaire 2026"
+    ],
+    "contre": [
+     "La taxe sur les logements vacants",
+     "Le vœu de jumelage entre Mulhouse et une collectivité palestinienne"
+    ]
+   },
+   {
+    "date": "2026-06-25",
+    "resume": "2026-06-27-voici-quelques-uns-des-votes-de-notre-groupe",
     "interventions": [
-     {"titre": "Subvention à la HEAR : respect pour nos policiers", "texte": "L’argent public ne doit pas financer une piñata de voiture de police accompagnée de slogans hostiles aux forces de l’ordre.", "article": "2026-06-26-halte-aux-provocations-anti-flics-avec-l-argent"}],
-    "pour": ["Les subventions aux associations de commerçants", "Le soutien aux centres sociaux mulhousiens"],
-    "abstention": ["Le compte financier, faute de visibilité sur les finances de la Ville"],
-    "contre": ["La subvention à la HEAR"]},
-   {"date": "2026-05-28", "resume": "2026-05-29-lors-du-conseil-municipal-de-mulhouse-du-28",
+     {
+      "titre": "Subvention à la HEAR : respect pour nos policiers",
+      "texte": "L’argent public ne doit pas financer une piñata de voiture de police accompagnée de slogans hostiles aux forces de l’ordre.",
+      "article": "2026-06-26-halte-aux-provocations-anti-flics-avec-l-argent"
+     }
+    ],
+    "pour": [
+     "Les subventions aux associations de commerçants",
+     "Le soutien aux centres sociaux mulhousiens"
+    ],
+    "abstention": [
+     "Le compte financier, faute de visibilité sur les finances de la Ville"
+    ],
+    "contre": [
+     "La subvention à la HEAR"
+    ]
+   },
+   {
+    "date": "2026-05-28",
+    "resume": "2026-05-29-lors-du-conseil-municipal-de-mulhouse-du-28",
     "interventions": [
-     {"titre": "Santé : lits supprimés, urgences saturées", "texte": "J’ai interpellé la première adjointe, qui a demandé les délégations Santé et Handicap tout en soutenant le bilan des gouvernements d’Emmanuel Macron.", "article": "2026-05-28-sante-a-mulhouse-madame-million-quel-camp-choisissez"},
-     {"titre": "Orchestre national : un audit indépendant", "texte": "Gouvernance, rémunérations, pratiques anciennes : j’ai demandé un audit complet et indépendant.", "article": "2026-05-29-crise-a-l-orchestre-national-de-mulhouse"}]},
-   {"date": "2026-04", "resume": "2026-04-09-mulhouse-les-elus-s-augmentent-de-20-lara",
+     {
+      "titre": "Santé : lits supprimés, urgences saturées",
+      "texte": "J’ai interpellé la première adjointe, qui a demandé les délégations Santé et Handicap tout en soutenant le bilan des gouvernements d’Emmanuel Macron.",
+      "article": "2026-05-28-sante-a-mulhouse-madame-million-quel-camp-choisissez"
+     },
+     {
+      "titre": "Orchestre national : un audit indépendant",
+      "texte": "Gouvernance, rémunérations, pratiques anciennes : j’ai demandé un audit complet et indépendant.",
+      "article": "2026-05-29-crise-a-l-orchestre-national-de-mulhouse"
+     }
+    ]
+   },
+   {
+    "date": "2026-04",
+    "resume": "2026-04-09-mulhouse-les-elus-s-augmentent-de-20-lara",
     "interventions": [
-     {"titre": "Activité physique des jeunes", "texte": "Nous soutenons la démarche. J’ai demandé un bilan précis pour en mesurer les résultats.", "article": "2026-04-11-au-dernier-conseil-municipal-je-suis-intervenu-sur"}],
-    "contre": ["La revalorisation des indemnités des élus : +20 % pour l’enveloppe globale, +51 % pour la première adjointe"]},
-   {"date": "2026-03-27", "resume": "2026-03-28-ce-vendredi-27-mars-j-ai-eu-l", "note": "Installation du conseil municipal : je siège pour la première fois."}
-  ]
+     {
+      "titre": "Activité physique des jeunes",
+      "texte": "Nous soutenons la démarche. J’ai demandé un bilan précis pour en mesurer les résultats.",
+      "article": "2026-04-11-au-dernier-conseil-municipal-je-suis-intervenu-sur"
+     }
+    ],
+    "contre": [
+     "La revalorisation des indemnités des élus : +20 % pour l’enveloppe globale, +51 % pour la première adjointe"
+    ]
+   },
+   {
+    "date": "2026-03-27",
+    "resume": "2026-03-28-ce-vendredi-27-mars-j-ai-eu-l",
+    "note": "Installation du conseil municipal : je siège pour la première fois."
+   }
+  ],
+  "actus": "Actualités du conseil",
+  "ancre": "mulhouse"
  },
  "m2a": {
   "titre": "Agglomération m2A",
   "intro": "Conseiller d’agglomération depuis avril 2026, je défends à Mulhouse Alsace Agglomération le pouvoir d’achat, les transports, la santé et nos communes, aux côtés de Christelle Ritz.",
   "sujet": "Mes votes",
-  "photo": "m2a.jpg", "alt": "Visite du centre d’exploitation de Soléa lors des portes ouvertes de m2A",
+  "photo": "m2a.jpg",
+  "alt": "Visite du centre d’exploitation de Soléa lors des portes ouvertes de m2A",
   "recherche": "m2a|conseil d.agglom",
   "seances": [
-   {"date": "2026-12-07", "resume": "2026-12-07-en-resume-conseil-d-agglomeration-m2a-du-7",
-    "interventions": [{"titre": "Un train direct entre Mulhouse et l’EuroAirport", "texte": "Cette liaison, attendue depuis des années, doit devenir une priorité. J’ai demandé des engagements concrets, un calendrier et une vigilance sur la participation suisse et la fiscalité locale.", "article": "2026-12-07-en-resume-conseil-d-agglomeration-m2a-du-7"}],
-    "pour": ["La candidature de m2A au RER Mulhouse–Bâle, avec un train visé toutes les 30 minutes", "Le financement des structures d’accueil des jeunes enfants", "Le soutien au Musée national de l’Automobile", "Le vœu sur le projet de loi de finances 2027, pour défendre les moyens de nos communes"]},
-   {"date": "2026-10-12",
-    "pour": [["Les subventions à l’Université de Haute-Alsace", "2026-10-12-des-subventions-pour-soutenir-l-universite-de-haute"], ["Les subventions de prévention de la délinquance, de la radicalisation et de sécurité routière", "2026-10-12-des-subventions-pour-soutenir-les-actions-de-prevention"]]},
-   {"date": "2026-06-22",
-    "interventions": [{"titre": "Protoxyde d’azote : l’alerte d’un soignant", "texte": "J’ai rappelé les risques neurologiques pour les jeunes et les nuisances des bonbonnes abandonnées.", "article": "2026-06-23-j-ai-vote-pour-renforcer-la-lutte-contre"}],
-    "pour": [["La prévention de l’usage détourné du protoxyde d’azote", "2026-06-23-j-ai-vote-pour-renforcer-la-lutte-contre"], ["La gratuité du réseau Soléa les samedis d’été", "2026-06-22-soutenir-le-pouvoir-d-achat-c-est-aussi"]],
-    "contre": [["L’augmentation des tarifs du périscolaire", "2026-06-23-j-ai-vote-contre-l-augmentation-des-tarifs"], ["Le refus d’exonérer de taxe foncière les entreprises qui s’installent dans les quartiers prioritaires", "2026-06-22-j-ai-vote-contre-la-suppression-d-un"]]},
-   {"date": "2026-04-07", "resume": "2026-04-07-ce-soir-installation-du-conseil-d-agglomeration-de", "note": "Installation du conseil d’agglomération."}
-  ]
+   {
+    "date": "2026-12-07",
+    "resume": "2026-12-07-en-resume-conseil-d-agglomeration-m2a-du-7",
+    "interventions": [
+     {
+      "titre": "Un train direct entre Mulhouse et l’EuroAirport",
+      "texte": "Cette liaison, attendue depuis des années, doit devenir une priorité. J’ai demandé des engagements concrets, un calendrier et une vigilance sur la participation suisse et la fiscalité locale.",
+      "article": "2026-12-07-en-resume-conseil-d-agglomeration-m2a-du-7"
+     }
+    ],
+    "pour": [
+     "La candidature de m2A au RER Mulhouse–Bâle, avec un train visé toutes les 30 minutes",
+     "Le financement des structures d’accueil des jeunes enfants",
+     "Le soutien au Musée national de l’Automobile",
+     "Le vœu sur le projet de loi de finances 2027, pour défendre les moyens de nos communes"
+    ]
+   },
+   {
+    "date": "2026-10-12",
+    "pour": [
+     [
+      "Les subventions à l’Université de Haute-Alsace",
+      "2026-10-12-des-subventions-pour-soutenir-l-universite-de-haute"
+     ],
+     [
+      "Les subventions de prévention de la délinquance, de la radicalisation et de sécurité routière",
+      "2026-10-12-des-subventions-pour-soutenir-les-actions-de-prevention"
+     ]
+    ]
+   },
+   {
+    "date": "2026-06-22",
+    "interventions": [
+     {
+      "titre": "Protoxyde d’azote : l’alerte d’un soignant",
+      "texte": "J’ai rappelé les risques neurologiques pour les jeunes et les nuisances des bonbonnes abandonnées.",
+      "article": "2026-06-23-j-ai-vote-pour-renforcer-la-lutte-contre"
+     }
+    ],
+    "pour": [
+     [
+      "La prévention de l’usage détourné du protoxyde d’azote",
+      "2026-06-23-j-ai-vote-pour-renforcer-la-lutte-contre"
+     ],
+     [
+      "La gratuité du réseau Soléa les samedis d’été",
+      "2026-06-22-soutenir-le-pouvoir-d-achat-c-est-aussi"
+     ]
+    ],
+    "contre": [
+     [
+      "L’augmentation des tarifs du périscolaire",
+      "2026-06-23-j-ai-vote-contre-l-augmentation-des-tarifs"
+     ],
+     [
+      "Le refus d’exonérer de taxe foncière les entreprises qui s’installent dans les quartiers prioritaires",
+      "2026-06-22-j-ai-vote-contre-la-suppression-d-un"
+     ]
+    ]
+   },
+   {
+    "date": "2026-04-07",
+    "resume": "2026-04-07-ce-soir-installation-du-conseil-d-agglomeration-de",
+    "note": "Installation du conseil d’agglomération."
+   }
+  ],
+  "actus": "Actualités de m2A",
+  "ancre": "m2a",
+  "theme": "m2A"
  }
 }
