@@ -1,16 +1,56 @@
-"""Fabrique le site (dossier public/) à partir de data/articles.json et des gabarits."""
-import json, shutil
+"""Fabrique le site (dossier public/) à partir de data/articles.json, data/carte.json et des gabarits."""
+import json, math, re, shutil, unicodedata
+from collections import Counter
 from html import escape as e
 from pathlib import Path
+
+from PIL import Image
 
 R = Path(__file__).parent
 OUT = R / "public"
 FB = "https://www.facebook.com/PierrePinto68/"
 CONF = json.loads((R / "config.json").read_text("utf-8"))
+CARTE = json.loads((R / "data/carte.json").read_text("utf-8"))
+CIRCO = {c["nom"]: c for c in CARTE["circo"]["communes"]}
+MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+COURT = "janv. févr. mars avril mai juin juil. août sept. oct. nov. déc.".split()
+FLECHE = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 13L13 3M5 3h8v8"/></svg>'
+# Décalage (dx, dy) des noms et des ronds quand le centre de la commune ne convient pas
+PLACE = {"Mulhouse": (-10, -4), "Riedisheim": (20, 0), "Morschwiller-le-Bas": (-14, 0), "Zimmersheim": (2, -20), "Eschentzwiller": (-22, 22), "Brunstatt-Didenheim": (-10, -8), "Bruebach": (8, 2)}
 
 
-def page(titre, desc, corps, base, script=""):
+def slug(t):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()).strip("-")
+
+
+def propre(t):
+    t = "".join(c for c in t if unicodedata.category(c) not in ("So", "Cs", "Cf", "Sk") and c not in "\ufe0f\u20e3")
+    return " ".join(re.sub(r"https?://\S+", "", t).replace("#", "").split())
+
+
+def court(t, n):
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+
+
+def resume(a, n=170):
+    """Description : la suite du texte, sans répéter le titre."""
+    brut = re.sub(r"(?:\s*(?:#\w+|[^\w\s#.!?»)%€]+))+\s*$", "", " ".join(a["texte"]))  # mots-dièse de fin
+    t, ti = propre(brut), a["titre"].rstrip("…").strip()
+    if not a["titre"].endswith("…") and t.startswith(ti):
+        t = t[len(ti):].lstrip(" .!?:–-»")
+    return court(t, n)
+
+
+def date_txt(j):
+    return f"{'1er' if j[8:] == '01' else int(j[8:])} {MOIS[int(j[5:7]) - 1]} {j[:4]}"
+
+
+def page(titre, desc, corps, base, actif="", image=""):
     robots = "" if CONF["indexer"] else '<meta name="robots" content="noindex">\n'
+    og = f'<meta property="og:image" content="{CONF["domaine"]}/{e(image or "static/portrait.jpg")}">'
+    liens = [("actualites/", "Actualités"), ("sur-le-terrain/", "Sur le terrain"), ("#parcours", "Parcours"), ("#contact", "Contact")]
+    accueil = base or "./"
+    nav = "".join(f'<a href="{(accueil if h[0] == "#" else base) + h}"{" aria-current=page" if h == actif else ""}>{t}</a>' for h, t in liens)
     return f"""<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -18,29 +58,77 @@ def page(titre, desc, corps, base, script=""):
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(desc)}">
+{og}
 {robots}<link rel="icon" href="{base}static/logo.png">
 <link rel="stylesheet" href="{base}static/style.css">
-</head><body>
-<header><div class="in"><a class="logo" href="{base or './'}"><img src="{base}static/logo.png" width="148" height="60" alt="Pierre Pinto, accueil"></a><nav aria-label="Menu principal"><a href="{base or './'}">Accueil</a><a href="{base}#engagement">Engagement</a><a href="{base}actualites/">Actualités</a><a href="{base}#contact">Contact</a></nav></div></header>
+<script src="{base}static/site.js"></script>
+</head><body><a class="saut" href="#contenu">Aller au contenu</a>
+<header><div class="in"><a class="logo" href="{accueil}"><img src="{base}static/logo.png" width="133" height="54" alt="Pierre Pinto, accueil"></a><button id="menu" type="button" aria-expanded="false">Menu</button><nav aria-label="Menu principal">{nav}</nav></div></header>
 {corps}
 <footer><div class="in"><span>Pierre Pinto, Mulhouse</span><a href="{base}mentions-legales/">Mentions légales</a></div></footer>
-{script}</body></html>
+</body></html>
 """
 
 
-def court(t, n):
-    t = " ".join(t.split())
-    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+def carte_article(a, base, une=False):
+    if a.get("photo"):
+        vue = f'<div class="vue"><img src="{base}vignettes/{e(a["photo"])}" width="800" height="500" alt=""{"" if une else " loading=lazy"}></div>'
+    else:
+        vue = f'<div class="vue sans"><span>{e(a["theme"])}</span></div>'
+    return (f'<article class="art-c{" une" if une else ""}" data-theme="{e(a["theme"])}">{vue}<div class="corps"><div class="meta"><b>{e(a["theme"])}</b><span>{e(a["date"] or "")}</span></div>'
+            f'<h3><a href="{base}actualites/{a["id"]}/">{e(a["titre"])}</a></h3><p>{e(resume(a, 320 if une else 170))}</p><div class="lire">Lire l’article{FLECHE}</div></div></article>')
 
 
-def meta(a):
-    return f'<span class="meta">{e(", ".join(x for x in (a["theme"], a["date"]) if x))}</span>'
+def carte_etape(a, base):
+    s = a["etape"]
+    img = f'<img src="{base}vignettes/{e(a["photo"])}" width="84" height="72" alt="" loading="lazy">' if a.get("photo") else ""
+    return (f'<li class="etape{"" if img else " nue"}" data-l="{" ".join(slug(l) for l in s["lieux"])}"><div class="jour"><b>{int(s["date"][8:])}</b>{COURT[int(s["date"][5:7]) - 1]}</div>'
+            f'<div><h3><a href="{base}actualites/{a["id"]}/">{e(s["titre"])}</a></h3><p>{e(" et ".join(s["lieux"]))}</p></div>{img}</li>')
 
 
-def carte(a, base):
-    img = f'<img src="{base}photos/{e(a["photo"])}" alt="" loading="lazy">' if a.get("photo") else ""
-    return (f'<a href="{base}actualites/{a["id"]}/" data-theme-article="{e(a["theme"])}">{img}{meta(a)}'
-            f'<h3>{e(a["titre"])}</h3><p>{e(court(a["texte"][0], 150))}</p></a>')
+def dessin_circo(etapes, base):
+    c = CARTE["circo"]
+    nb = Counter(l for a in etapes for l in a["etape"]["lieux"] if l in CIRCO)
+    pos = {n: (x["x"] + PLACE.get(n, (0, 0))[0], x["y"] + PLACE.get(n, (0, 0))[1]) for n, x in CIRCO.items()}
+    svg = "".join(f'<path class="ctx" d="{d}"/>' for d in c["contexte"])
+    svg += "".join(f'<path class="com{" vu" if nb[n] else ""}" data-c="{slug(n)}" d="{x["d"]}"/>' for n, x in CIRCO.items())
+    svg += f'<path class="contour" d="{c["contour"]}"/>'
+    # Le trajet, commune après commune, dans l'ordre des dates
+    suite = []
+    for a in sorted(etapes, key=lambda a: a["etape"]["date"]):
+        for l in a["etape"]["lieux"]:
+            if l in CIRCO and (not suite or suite[-1] != l):
+                suite.append(l)
+    traits = ""
+    for p, q in sorted({tuple(sorted(x)) for x in zip(suite, suite[1:])}):
+        (x1, y1), (x2, y2) = pos[p], pos[q]
+        traits += f"M{x1} {y1}Q{(x1 + x2) / 2 + (y2 - y1) * .18:.0f} {(y1 + y2) / 2 - (x2 - x1) * .18:.0f} {x2} {y2}"
+    svg += f'<path class="route" d="{traits}"/>'
+    for n in CIRCO:
+        x, y = pos[n]
+        if nb[n]:
+            r = round(15 + 3.2 * math.sqrt(nb[n]))
+            svg += (f'<g class="rond" role="button" tabindex="0" data-c="{slug(n)}" aria-label="{e(n)} : {nb[n]} déplacement{"s" if nb[n] > 1 else ""}"><circle cx="{x}" cy="{y}" r="{r}"/><text x="{x}" y="{y}" dy=".36em">{nb[n]}</text></g>'
+                    f'<text class="nom" data-c="{slug(n)}" x="{x}" y="{y + r + 19}">{e(n)}</text>')
+        else:
+            svg += f'<text class="nom non" x="{x}" y="{y + 5}">{e(n)}</text>'
+    return (f'<div class="carte" data-page="{base}sur-le-terrain/"><svg viewBox="0 0 {c["w"]} {c["h"]}" role="group" aria-label="Carte de la 5e circonscription du Haut-Rhin">{svg}</svg>'
+            f'<div class="legende"><span>Le chiffre indique le nombre de déplacements.</span><label><input type="checkbox" id="relier" checked>Relier les étapes</label></div></div>'), nb
+
+
+def dessin_alsace(nb):
+    c = CARTE["alsace"]
+    svg = "".join(f'<path class="dep" d="{d}"/>' for d in c["depts"]) + f'<path class="ici" d="{c["circo"]}"/>'
+    x0, y0 = c["villes"]["Mulhouse"]
+    svg += f'<text class="i" x="{x0 + 52}" y="{y0 + 40}">5e circo</text>'
+    for n in nb:
+        if n not in c["villes"]:
+            continue
+        x, y = c["villes"][n]
+        g = x > c["w"] * .55 or n == "Colmar"
+        bas = n.startswith("Masevaux")
+        svg += f'<circle class="pt" cx="{x}" cy="{y}" r="{11 + 2 * nb[n]}"/><text x="{x - 30 if bas else x + (-22 if g else 22)}" y="{y + (44 if bas else 9)}"{" class=g" if g else ""}>{e(n.replace("-Niederbruck", ""))}</text>'
+    return f'<div class="als"><svg viewBox="0 0 {c["w"]} {c["h"]}" style="display:block;width:100%;height:auto;font-family:Figtree,sans-serif;font-weight:600" role="img" aria-label="Carte de l’Alsace avec les déplacements hors de la circonscription">{svg}</svg></div>'
 
 
 def ecrire(chemin, texte):
@@ -49,13 +137,20 @@ def ecrire(chemin, texte):
     p.write_text(texte, "utf-8")
 
 
-FILTRE = """<script>
-const bar=document.getElementById('bar'),cartes=[...document.querySelectorAll('[data-theme-article]')];
-bar.addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;
-for(const x of bar.children)x.setAttribute('aria-pressed',x===b);
-for(const c of cartes)c.hidden=b.dataset.c!=='Tout'&&c.dataset.themeArticle!==b.dataset.c});
-</script>
-"""
+def vignette(a):
+    """Recadre la photo en 16/10 autour de son point important."""
+    im = Image.open(R / "data/photos" / a["photo"])
+    fx, fy = a.get("foyer") or [.5, .36]
+    w, h = im.size
+    lw, lh = (w, w / 1.6) if w / h < 1.6 else (h * 1.6, h)
+    x, y = min(max(fx * w - lw / 2, 0), w - lw), min(max(fy * h - lh * .45, 0), h - lh)
+    (OUT / "vignettes").mkdir(exist_ok=True)
+    im.crop((int(x), int(y), int(x + lw), int(y + lh))).resize((800, 500), Image.LANCZOS).save(OUT / "vignettes" / a["photo"], quality=80, progressive=True)
+
+
+def lier(p):
+    p = re.sub(r"(https?://[^\s<)]+)", lambda m: f'<a href="{m[1]}">{court(re.sub("^https?://(www.)?", "", m[1]), 48)}</a>', e(p))
+    return p.replace("\n", "<br>")
 
 
 def main():
@@ -64,31 +159,55 @@ def main():
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(R / "static", OUT / "static")
     shutil.copytree(R / "data/photos", OUT / "photos", ignore=shutil.ignore_patterns(".gitkeep"))
+    for a in arts:
+        if a.get("photo"):
+            vignette(a)
 
+    etapes = sorted((a for a in arts if a.get("etape")), key=lambda a: (a["etape"]["date"], a["tri"]), reverse=True)
+    ici = [a for a in etapes if any(l in CIRCO for l in a["etape"]["lieux"])]
+    alsace = [a for a in etapes if a not in ici and a["etape"]["lieux"][0] in CARTE["alsace"]["villes"]]
+    loin = [a for a in etapes if a not in ici and a not in alsace]
+
+    svg, nb = dessin_circo(ici, "")
+    phrase = f"{len(ici)} déplacements dans {len([n for n in CIRCO if nb[n]])} communes de la 5e circonscription du Haut-Rhin, depuis mars 2026."
     acc = (R / "gabarits/accueil.html").read_text("utf-8")
-    ecrire("index.html", page("Pierre Pinto, conseiller municipal de Mulhouse",
-           "Site de Pierre Pinto, conseiller municipal de Mulhouse et conseiller d’agglomération m2A.",
-           acc.replace("{{LISTE}}", "".join(carte(a, "") for a in arts[:9])), ""))
+    for cle, val in {"LISTE": "".join(carte_article(a, "", i == 0) for i, a in enumerate(arts[:7])), "RESUME": phrase, "CARTE": svg,
+                     "ETAPES": "".join(carte_etape(a, "") for a in ici[:5])}.items():
+        acc = acc.replace("{{" + cle + "}}", val)
+    ecrire("index.html", page("Pierre Pinto, conseiller municipal de Mulhouse", "Site de Pierre Pinto, conseiller municipal de Mulhouse et conseiller d’agglomération m2A.", acc, ""))
 
-    themes = ["Tout"] + list(dict.fromkeys(a["theme"] for a in arts))
-    boutons = "".join(f'<button type="button" data-c="{e(t)}" aria-pressed="{str(t == "Tout").lower()}">{e(t)}</button>' for t in themes)
+    # Page de la carte
+    svg, nb = dessin_circo(ici, "../")
+    mois = list(dict.fromkeys(a["etape"]["date"][:7] for a in ici))
+    liste = "".join(f'<section><h2 class="mois">{MOIS[int(m[5:]) - 1].capitalize()} {m[:4]}</h2><ul class="etapes">{"".join(carte_etape(a, "../") for a in ici if a["etape"]["date"][:7] == m)}</ul></section>' for m in mois)
+    puces = '<button type="button" class="puce" data-c="" aria-pressed="true">Toutes</button>' + "".join(f'<button type="button" class="puce" data-c="{slug(n)}" aria-pressed="false">{e(n)} ({k})</button>' for n, k in nb.most_common())
+    hors = f'<h3 class="mois">Au-delà de l’Alsace</h3><ul class="etapes">{"".join(carte_etape(a, "../") for a in loin)}</ul>' if loin else ""
+    corps = (f'<main id="contenu" class="pagecarte"><section class="bande"><div class="in"><div class="tete"><div><h1 style="font-size:clamp(36px,5.4vw,60px)">Sur le terrain</h1><p>{phrase} Choisissez une commune sur la carte ou ci-dessous.</p></div></div>'
+             f'<div class="filtres" id="communes" role="group" aria-label="Filtrer par commune">{puces}</div><div class="duo"><div id="liste">{liste}</div><div class="fixe">{svg}</div></div></div></section>'
+             f'<section class="bande ailleurs"><div class="in"><div class="tete"><h2>Ailleurs en Alsace</h2></div><div class="duo">{dessin_alsace(Counter(l for a in alsace for l in a["etape"]["lieux"]))}<div><ul class="etapes">{"".join(carte_etape(a, "../") for a in alsace)}</ul>{hors}</div></div></div></section></main>')
+    ecrire("sur-le-terrain/index.html", page("Sur le terrain | Pierre Pinto", phrase, corps, "../", "sur-le-terrain/"))
+
+    # Toutes les actualités
+    themes = ["Tout"] + [t for t, _ in Counter(a["theme"] for a in arts).most_common()]
+    boutons = "".join(f'<button type="button" class="puce" data-t="{e(t)}" aria-pressed="{str(t == "Tout").lower()}">{e(t)}</button>' for t in themes)
     ecrire("actualites/index.html", page("Actualités | Pierre Pinto", "Toutes les actualités de Pierre Pinto.",
-           f'<main class="band"><div class="in"><h1 class="titre">Actualités</h1><div class="bar" id="bar" role="group" aria-label="Filtrer par thème">{boutons}</div>'
-           f'<div id="list">{"".join(carte(a, "../") for a in arts)}</div></div></main>', "../", FILTRE))
+           f'<main class="bande" id="contenu"><div class="in"><div class="tete"><h1 style="font-size:clamp(36px,5.4vw,60px)">Actualités</h1></div><div class="filtres" id="themes" role="group" aria-label="Filtrer les actualités">{boutons}<input id="cherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les actualités"></div>'
+           f'<div class="grille" id="toutes">{"".join(carte_article(a, "../") for a in arts)}</div><p class="rien" id="rien" hidden>Aucune actualité ne correspond à cette recherche.</p><div class="centre"><button type="button" class="btn vide" id="plus" hidden style="background:none;border:0;font:600 17px Figtree,sans-serif;cursor:pointer">Afficher plus</button></div></div></main>', "../", "actualites/"))
 
     for i, a in enumerate(arts):
-        n = arts[(i + 1) % len(arts)]
-        img = f'<img src="../../photos/{e(a["photo"])}" alt="">' if a.get("photo") else ""
-        lien = a.get("lien") or FB
-        bouton = ("Voir la publication sur Facebook" if a["source"] == "facebook" else "Voir la vidéo sur Facebook") if a.get("lien") else "Voir ma Page Facebook"
-        texte = "".join(f"<p>{e(p).replace(chr(10), '<br>')}</p>" for p in a["texte"])
-        ecrire(f'actualites/{a["id"]}/index.html', page(a["titre"] + " | Pierre Pinto", court(a["texte"][0], 155),
-               f'<main class="band"><article class="art"><a class="back" href="../">Toutes les actualités</a><br>{meta(a)}<h1>{e(a["titre"])}</h1>{img}{texte}'
-               f'<a class="btn" href="{e(lien)}">{bouton}</a><div class="nx"><span class="meta">Article suivant</span><br><a href="../{n["id"]}/">{e(n["titre"])}</a></div></article></main>', "../../"))
+        img = f'<img class="photo" src="../../photos/{e(a["photo"])}" alt="">' if a.get("photo") else ""
+        lien, nom = (a["lien"], "Voir la publication sur Facebook" if a["source"] == "facebook" else "Voir la vidéo sur Facebook") if a.get("lien") else (FB, "Voir ma Page Facebook")
+        lieux = [l for l in (a.get("etape") or {}).get("lieux", []) if l in CIRCO]
+        lieux = f'<div class="lieux">{"".join(f"""<a href="../../sur-le-terrain/#{slug(l)}">{e(l)} sur la carte</a>""" for l in lieux)}</div>' if lieux else ""
+        autres = [b for b in arts[i + 1:] + arts[:i] if b["theme"] == a["theme"]][:3]
+        ecrire(f'actualites/{a["id"]}/index.html', page(a["titre"] + " | Pierre Pinto", resume(a, 155),
+               f'<main id="contenu"><article class="bande" style="padding-top:32px"><div class="art"><a class="retour" href="../">Toutes les actualités</a><h1>{e(a["titre"])}</h1><div class="meta" style="margin-bottom:28px"><b>{e(a["theme"])}</b><span>{e(a["date"] or "")}</span></div>{img}{lieux}'
+               f'{"".join(f"<p>{lier(p)}</p>" for p in a["texte"])}<a class="btn" href="{e(lien)}">{nom}</a></div></article>'
+               f'<section class="bande" style="background:var(--voile)"><div class="in"><div class="tete"><h2>À lire aussi</h2></div><div class="grille">{"".join(carte_article(b, "../../") for b in autres)}</div></div></section></main>',
+               "../../", "actualites/", f'vignettes/{a["photo"]}' if a.get("photo") else ""))
 
-    ecrire("mentions-legales/index.html", page("Mentions légales | Pierre Pinto", "Mentions légales du site de Pierre Pinto.",
-           (R / "gabarits/mentions-legales.html").read_text("utf-8"), "../"))
-    print(len(arts), "articles")
+    ecrire("mentions-legales/index.html", page("Mentions légales | Pierre Pinto", "Mentions légales du site de Pierre Pinto.", (R / "gabarits/mentions-legales.html").read_text("utf-8"), "../"))
+    print(len(arts), "articles,", len(ici), "déplacements dans la circonscription,", len(alsace), "ailleurs en Alsace,", len(loin), "plus loin")
 
 
 if __name__ == "__main__":

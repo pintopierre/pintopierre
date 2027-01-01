@@ -13,7 +13,11 @@
    "➡️ https://www.amazon.fr/s?k=Gouverner+Jordan+Bardella"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1566055208874267"
+  "fb": "104114048386912_1566055208874267",
+  "foyer": [
+   0.382,
+   0.577
+  ]
  },
  {
   "id": "2026-11-04-face-aux-promesses-non-tenues-marine-le-pen",
@@ -29,7 +33,11 @@
    "🚀 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1564111539068634"
+  "fb": "104114048386912_1564111539068634",
+  "foyer": [
+   0.506,
+   0.43
+  ]
  },
  {
   "id": "2026-11-04-marine-presidente",
@@ -44,7 +52,11 @@
    "🔗 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1564696839010104"
+  "fb": "104114048386912_1564696839010104",
+  "foyer": [
+   0.268,
+   0.427
+  ]
  },
  {
   "id": "2026-11-04-rendez-vous-le-26-novembre-a-mulhouse",
@@ -59,7 +71,11 @@
    "Avec Christelle Ritz, nous aurons le plaisir d’accueillir Virginie Joron, député européen, sur nos 5ᵉ et 6ᵉ circonscriptions du Haut-Rhin, pour une soirée d’échanges et de convivialité !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1564108942402227"
+  "fb": "104114048386912_1564108942402227",
+  "foyer": [
+   0.651,
+   0.306
+  ]
  },
  {
   "id": "2026-11-01-present-avec-christelle-ritz-ce-dimanche-1er-novembre",
@@ -74,7 +90,18 @@
    "💐 Un moment de recueillement et de mémoire pour saluer celles et ceux qui, au fil des générations, ont contribué à construire la Mulhouse d’aujourd’hui."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1561540659325722"
+  "fb": "104114048386912_1561540659325722",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-01",
+   "titre": "Hommage aux anciens maires de Mulhouse"
+  },
+  "foyer": [
+   0.201,
+   0.732
+  ]
  },
  {
   "id": "2026-10-30-j-ai-assiste-cet-apres-midi-a-une",
@@ -90,7 +117,18 @@
    "👏🏻 Bravo aux équipes mobilisées pour cette impressionnante prouesse technique !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1559673916179063"
+  "fb": "104114048386912_1559673916179063",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-30",
+   "titre": "Pose des poutres de la passerelle, rue de Dornach"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-30-present-hier-soir-a-l-inauguration-du-nouveau",
@@ -105,7 +143,18 @@
    "🕊️ Un lieu essentiel pour notre ville, qui permet aux familles de se recueillir et de rendre un dernier hommage à leurs proches dans un cadre digne, apaisant et respectueux."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1559501652862956"
+  "fb": "104114048386912_1559501652862956",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-29",
+   "titre": "Inauguration au centre funéraire"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-25-quel-magnifique-lancement-de-campagne-presidentielle-a-orleans",
@@ -123,7 +172,11 @@
    "#Marine2027"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1554377556708699"
+  "fb": "104114048386912_1554377556708699",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-10-24-lors-du-xixe-congres-du-rn-a-orleans",
@@ -139,7 +192,11 @@
    "🇫🇷 Rejoignez-nous : adhesions.rassemblementnational.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1553283413484780"
+  "fb": "104114048386912_1553283413484780",
+  "foyer": [
+   0.512,
+   0.314
+  ]
  },
  {
   "id": "2026-10-18-on-termine-le-week-end-en-circonscription",
@@ -156,7 +213,18 @@
    "Un grand merci et bravo au S'Frescha Club et à tous ses bénévoles pour ces 40 ans d'énergie ! 👏🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1547389174074204"
+  "fb": "104114048386912_1547389174074204",
+  "etape": {
+   "lieux": [
+    "Morschwiller-le-Bas"
+   ],
+   "date": "2026-10-18",
+   "titre": "40e Fête de la grenouille"
+  },
+  "foyer": [
+   0.44,
+   0.444
+  ]
  },
  {
   "id": "2026-10-18-120-ans-du-schweissdissi-a-mulhouse",
@@ -172,7 +240,18 @@
    "Une belle occasion de rappeler l’importance de préserver notre patrimoine et notre identité mulhousienne !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1547280977418357"
+  "fb": "104114048386912_1547280977418357",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-17",
+   "titre": "120 ans du Schweissdissi, parc Tivoli"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-18-aujourd-hui-a-mulhouse-en-tant-qu-elu",
@@ -193,7 +272,11 @@
    "🇫🇷 Mulhouse mérite de retrouver la sécurité, l’ordre et la tranquillité. Face à la violence et à l’impunité, il est temps de rétablir l’autorité !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1547171617429293"
+  "fb": "104114048386912_1547171617429293",
+  "foyer": [
+   0.684,
+   0.723
+  ]
  },
  {
   "id": "2026-10-18-violences-a-mulhouse-les-habitants-meritent-mieux",
@@ -223,7 +306,11 @@
    "En 2027, faites le choix du sursaut !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1546706804142441"
+  "fb": "104114048386912_1546706804142441",
+  "foyer": [
+   0.511,
+   0.432
+  ]
  },
  {
   "id": "2026-10-17-a-mulhouse-comme-partout-en-france-la-decennie",
@@ -239,7 +326,11 @@
    "Les Français exigent le retour de l’ordre et de la sécurité ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1546561087490346"
+  "fb": "104114048386912_1546561087490346",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-17-ce-matin-en-action-sur-les-marches-de",
@@ -257,7 +348,19 @@
    "🚀 Rejoignez-nous : https://marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1546116390868149"
+  "fb": "104114048386912_1546116390868149",
+  "etape": {
+   "lieux": [
+    "Mulhouse",
+    "Brunstatt-Didenheim"
+   ],
+   "date": "2026-10-17",
+   "titre": "Sur les marchés"
+  },
+  "foyer": [
+   0.768,
+   0.201
+  ]
  },
  {
   "id": "2026-10-16-il-y-a-6-ans-samuel-paty-etait",
@@ -273,7 +376,11 @@
    "Face à l’islamisme, nous ne céderons rien. Défendre nos enseignants, notre école et les valeurs de la République est un devoir ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1545270407619414"
+  "fb": "104114048386912_1545270407619414",
+  "foyer": [
+   0.65,
+   0.292
+  ]
  },
  {
   "id": "2026-10-15-face-au-chaos-et-a-ceux-qui-l",
@@ -289,7 +396,11 @@
    "#ObjectifElysee2027"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1544682371011551"
+  "fb": "104114048386912_1544682371011551",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-15-chers-adherents",
@@ -306,7 +417,11 @@
    "➡️ Vote en ligne : https://www.congres2026.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1544581257688329"
+  "fb": "104114048386912_1544581257688329",
+  "foyer": [
+   0.513,
+   0.272
+  ]
  },
  {
   "id": "2026-10-14-action-collage-dans-la-5e-circonscription-du-haut",
@@ -323,7 +438,11 @@
    "🚀 Rejoignez-nous : marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1543546807791774"
+  "fb": "104114048386912_1543546807791774",
+  "foyer": [
+   0.365,
+   0.254
+  ]
  },
  {
   "id": "2026-10-13-a-mulhouse-les-deux-groupes-d-extreme-gauche",
@@ -339,7 +458,11 @@
    "Un décalage entre les discours et les actes qui mérite d’être dénoncé !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1542617294551392"
+  "fb": "104114048386912_1542617294551392",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-10-13-loiintegrale-nos-deputes-du-rassemblement-national-ont-soutenu",
@@ -354,7 +477,11 @@
    "Protection, justice, nouveaux délits… À défiler ⤵️"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1542588377887617"
+  "fb": "104114048386912_1542588377887617",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-13-un-devoir-de-memoire-essentiel",
@@ -370,7 +497,18 @@
    "Un moment fort de recueillement et de transmission, pour ne jamais oublier. 🙏🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1541719257974529"
+  "fb": "104114048386912_1541719257974529",
+  "etape": {
+   "lieux": [
+    "Rixheim"
+   ],
+   "date": "2026-10-11",
+   "titre": "Pose de sept pavés de mémoire"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-12-des-subventions-pour-soutenir-l-universite-de-haute",
@@ -386,7 +524,11 @@
    "🔬 Soutenir notre université et ses partenaires, c’est investir dans la recherche, encourager l’innovation et préparer l’avenir de notre territoire."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1541611614651960"
+  "fb": "104114048386912_1541611614651960",
+  "foyer": [
+   0.751,
+   0.397
+  ]
  },
  {
   "id": "2026-10-12-des-subventions-pour-soutenir-les-actions-de-prevention",
@@ -403,7 +545,11 @@
    "🤝🏻 Soutenir nos associations locales, c’est agir concrètement pour la prévention et la sécurité de tous."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1541559367990518"
+  "fb": "104114048386912_1541559367990518",
+  "foyer": [
+   0.751,
+   0.397
+  ]
  },
  {
   "id": "2026-10-11-47-ans-de-traditions-et-d-amitie-franco",
@@ -423,7 +569,18 @@
    "Groupe Culturel et Folklorique des Portugais de Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1539754394837682"
+  "fb": "104114048386912_1539754394837682",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-11",
+   "titre": "47 ans du Groupe folklorique portugais"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-10-present-hier-soir-au-palais-des-sports",
@@ -440,7 +597,18 @@
    "Félicitations à toute l’équipe et au staff ! Allez #Mulhouse ! 💪🏻🔥"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1539445028201952"
+  "fb": "104114048386912_1539445028201952",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-09",
+   "titre": "Match du Volley Mulhouse Alsace"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-10-marine-le-pen-et-jordan-bardella-incarnent-l",
@@ -455,7 +623,11 @@
    "Les présidentielles se préparent dès maintenant. Rejoignez-nous : marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1539203688226086"
+  "fb": "104114048386912_1539203688226086",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-09-n-en-deplaise-a-la-majorite-j-etais",
@@ -473,7 +645,18 @@
    "#Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1538121625000959"
+  "fb": "104114048386912_1538121625000959",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-09",
+   "titre": "Octobre rose"
+  },
+  "foyer": [
+   0.855,
+   0.586
+  ]
  },
  {
   "id": "2026-10-08-present-a-la-remise-des-instruments-aux-jeunes",
@@ -489,7 +672,18 @@
    "Soutenir l’accès à la culture et donner à notre jeunesse les moyens de s’épanouir sont des engagements essentiels pour notre territoire."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1537597405053381"
+  "fb": "104114048386912_1537597405053381",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-08",
+   "titre": "Remise des instruments, orchestre Démos"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-10-07-a-mulhouse-la-municipalite-repond-aux-sollicitations-de",
@@ -506,7 +700,11 @@
    "🇫🇷 Nous n’oublions pas."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1536463478500107"
+  "fb": "104114048386912_1536463478500107",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-06-sous-l-impulsion-de-la-presidente-marine-le",
@@ -520,7 +718,11 @@
    "Sous l’impulsion de la présidente Marine Le Pen, le gouvernement de Jordan Bardella engagera une série d’économies structurelles pour desserrer l’étau de la dette et du déficit public. Train de vie de l’État, Union européenne, millefeuille territorial, système social, immigration : nous rendrons des milliards d’euros aux Français."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1535459715267150"
+  "fb": "104114048386912_1535459715267150",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-05-action-collage",
@@ -537,7 +739,11 @@
    "➡️ marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1534804581999330"
+  "fb": "104114048386912_1534804581999330",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-02-au-conseil-municipal-de-mulhouse-nous-avons-interroge",
@@ -554,7 +760,11 @@
    "Mais renforcer le suivi de l’exécution du contrat (collecte, manipulation, recharge, redistribution), c’est indispensable.\nCe que les habitants attendent : des vélos en bon état, disponibles, et un service qui fonctionne vraiment comme prévu."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1531494618996993"
+  "fb": "104114048386912_1531494618996993",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-10-02-heureux-d-avoir-participe-a-l-inauguration-des",
@@ -570,7 +780,18 @@
    "Dans un contexte particulièrement difficile pour notre agriculture alsacienne, plus que jamais, soyons aux côtés de celles et ceux qui cultivent, produisent et font vivre notre territoire. 🌱🌼"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1531169419029513"
+  "fb": "104114048386912_1531169419029513",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-10-02",
+   "titre": "Journées d’octobre et Folie’Flore"
+  },
+  "foyer": [
+   0.537,
+   0.309
+  ]
  },
  {
   "id": "2026-10-01-chaque-annee-en-france-plus-de-60-000",
@@ -587,7 +808,11 @@
    "Continuons à sensibiliser et à soutenir la recherche."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1530460035767118"
+  "fb": "104114048386912_1530460035767118",
+  "foyer": [
+   0.411,
+   0.306
+  ]
  },
  {
   "id": "2026-10-01-a-mulhouse-comme-partout-en-france-83-policiers",
@@ -604,7 +829,11 @@
    "▶️ Signez la pétition : https://rassemblementnational.fr/petition/ecole-mettons-fin-au-chaos"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1530171155796006"
+  "fb": "104114048386912_1530171155796006",
+  "foyer": [
+   0.223,
+   0.289
+  ]
  },
  {
   "id": "2026-09-29-olivier-becht-candidat-de-la-rupture",
@@ -618,7 +847,11 @@
    "Olivier Becht, candidat de la rupture.\nLui qui a gouverné avec Macron.\nDrôle de timing.\nÉcoutez, sur BFM."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1528312552648533"
+  "fb": "104114048386912_1528312552648533",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-09-29-en-avant-avec-nos-senateurs-du-groupe-rn",
@@ -634,7 +867,11 @@
    "🚀 Cap sur l’élection présidentielle ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1528290542650734"
+  "fb": "104114048386912_1528290542650734",
+  "foyer": [
+   0.472,
+   0.268
+  ]
  },
  {
   "id": "2026-09-28-au-conseil-municipal-de-mulhouse-nous-avons-vote",
@@ -653,7 +890,11 @@
    "⚠️ Tous les autres groupes ont voté pour cette taxe."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1527361882743600"
+  "fb": "104114048386912_1527361882743600",
+  "foyer": [
+   0.386,
+   0.145
+  ]
  },
  {
   "id": "2026-09-25-conseil-municipal-de-mulhouse-24-09-2026",
@@ -675,7 +916,11 @@
    "Sécurité, pouvoir d’achat, transparence et intérêts des Mulhousiens : nous continuerons à les défendre. 🚀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1523860439760411"
+  "fb": "104114048386912_1523860439760411",
+  "foyer": [
+   0.688,
+   0.798
+  ]
  },
  {
   "id": "2026-09-24-prix-a-la-pompe-la-seule-solution-c",
@@ -692,7 +937,11 @@
    "Rendre du pouvoir d'achat à chaque foyer, maintenant. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1523061789840276"
+  "fb": "104114048386912_1523061789840276",
+  "foyer": [
+   0.203,
+   0.585
+  ]
  },
  {
   "id": "2026-09-24-l-ancien-ministre-de-borne-se-presente-desormais",
@@ -706,7 +955,11 @@
    "L’ancien ministre de Borne se présente désormais en candidat de la rupture.\nIl a gouverné avec eux.\nIl a défendu leur politique.\nIl porte leur bilan.\nChanger d’étiquette ne change pas les faits."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1522589356554186"
+  "fb": "104114048386912_1522589356554186",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-09-23-elections-senatoriales-27-septembre-2026",
@@ -724,7 +977,11 @@
    "Le 27 septembre, les grands électeurs du Haut-Rhin seront appelés à désigner leurs représentants au Sénat."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1521568663322922"
+  "fb": "104114048386912_1521568663322922",
+  "foyer": [
+   0.496,
+   0.229
+  ]
  },
  {
   "id": "2026-09-21-face-a-la-crise-du-logement-marine-le",
@@ -740,7 +997,11 @@
    "https://marinelepen.com/documents/LettreMarineLePen_Immobilier.pdf"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1520236340122821"
+  "fb": "104114048386912_1520236340122821",
+  "foyer": [
+   0.694,
+   0.224
+  ]
  },
  {
   "id": "2026-09-19-ca-suffit-les-corteges-de-mariage-violents-qui",
@@ -771,7 +1032,11 @@
    "👉🏻 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1517827587030363"
+  "fb": "104114048386912_1517827587030363",
+  "foyer": [
+   0.504,
+   0.332
+  ]
  },
  {
   "id": "2026-09-16-avec-ma-collegue-christelle-ritz-nous-etions-presents",
@@ -787,7 +1052,11 @@
    "MEF68"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1515412667271855"
+  "fb": "104114048386912_1515412667271855",
+  "foyer": [
+   0.498,
+   0.533
+  ]
  },
  {
   "id": "2026-09-15-soutien-a-nos-policiers",
@@ -805,7 +1074,11 @@
    "Alliance Police Nationale 68"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1514555197357602"
+  "fb": "104114048386912_1514555197357602",
+  "foyer": [
+   0.593,
+   0.437
+  ]
  },
  {
   "id": "2026-09-15-priorite-donnee-aux-francais-dans-l-acces-au",
@@ -819,7 +1092,11 @@
    "Priorité donnée aux Français dans l’accès au logement social, suppression des contraintes normatives pour faciliter l’accès à la propriété, loi anti-squat pour permettre de retrouver en quelques jours l’accès à son bien, crédit à taux zéro pour rénover son logement… : avec Marine Le Pen, le logement sera une priorité !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1514331327379989"
+  "fb": "104114048386912_1514331327379989",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-09-14-a-mulhouse-la-rentree-fait-tomber-les-masques",
@@ -850,7 +1127,18 @@
    "Un moment solennel de mémoire et de recueillement, aux côtés des Diables Bleus d’Alsace.\nFaire vivre le souvenir de celles et ceux qui ont servi la France, c’est aussi transmettre leur histoire et honorer leur engagement. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1512458017567320"
+  "fb": "104114048386912_1512458017567320",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-09-13",
+   "titre": "Commémoration des combats de Sidi-Brahim"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-09-12-ce-samedi-place-de-la-bourse-belle-ambiance",
@@ -866,7 +1154,18 @@
    "Des moments simples et partagés… utile de rappeler à certains que les élus du RN ont autant leur place que les autres."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1511877360958719"
+  "fb": "104114048386912_1511877360958719",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-09-12",
+   "titre": "20 ans du tramway, place de la Bourse"
+  },
+  "foyer": [
+   0.496,
+   0.355
+  ]
  },
  {
   "id": "2026-09-12-present-a-la-fete-du-sport-de-zillisheim",
@@ -880,7 +1179,18 @@
    "Présent à la Fête du Sport de #Zillisheim ! 🏅\nBravo aux associations et aux bénévoles pour leur engagement et leur dynamisme. 👏🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1511619677651154"
+  "fb": "104114048386912_1511619677651154",
+  "etape": {
+   "lieux": [
+    "Zillisheim"
+   ],
+   "date": "2026-09-12",
+   "titre": "Fête du sport"
+  },
+  "foyer": [
+   0.721,
+   0.71
+  ]
  },
  {
   "id": "2026-09-12-notre-lettre-d-information-est-arrivee",
@@ -897,7 +1207,11 @@
    "👉🏻 Découvrez notre nouvelle lettre d’information :\nrassemblementpourmulhouse.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1511355797677542"
+  "fb": "104114048386912_1511355797677542",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-09-11-opposons-nous-a-l-ecocontribution-du-grand-est",
@@ -931,7 +1245,11 @@
    "💪🏻 Participez à la campagne : https://marinelepen.com/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1509965691149886"
+  "fb": "104114048386912_1509965691149886",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-09-06-depute-fantome",
@@ -949,7 +1267,11 @@
    "La lettre que vous avez reçue n’est pas un bilan.\nC’est de la pub pour sa candidature."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1506330151513440"
+  "fb": "104114048386912_1506330151513440",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-09-06-ce-matin-j-ai-participe-a-la-ceremonie",
@@ -965,7 +1287,18 @@
    "Aux côtés de Christelle Ritz et Céline REANT."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1506203148192807"
+  "fb": "104114048386912_1506203148192807",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-09-06",
+   "titre": "Cérémonie du souvenir au cimetière israélite"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-09-06-belle-rentree-du-rnj-alsace",
@@ -982,7 +1315,11 @@
    "marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1506006601545795"
+  "fb": "104114048386912_1506006601545795",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-09-05-present-avec-christelle-ritz-a-willkumma-im-dorf",
@@ -997,7 +1334,18 @@
    "Un beau moment autour des traditions alsaciennes et de la convivialité. 🥨🎶"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1505453411601114"
+  "fb": "104114048386912_1505453411601114",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-09-05",
+   "titre": "Willkumma im Dorf, place de la Réunion"
+  },
+  "foyer": [
+   0.399,
+   0.356
+  ]
  },
  {
   "id": "2026-09-04-reouverture-de-l-axe-franklin-briand",
@@ -1030,7 +1378,11 @@
    "👉🏻 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1503493898463732"
+  "fb": "104114048386912_1503493898463732",
+  "foyer": [
+   0.478,
+   0.438
+  ]
  },
  {
   "id": "2026-09-02-visite-du-centre-d-exploitation-de-solea-a",
@@ -1046,7 +1398,18 @@
    "Merci aux équipes de Soléa pour leur accueil et la qualité de leurs explications."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1501858241960631"
+  "fb": "104114048386912_1501858241960631",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-09-02",
+   "titre": "Visite du centre d’exploitation Soléa"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-09-02-de-passage-a-masevaux-une-belle-decouverte-au",
@@ -1060,7 +1423,18 @@
    "De passage à Masevaux, une belle découverte au détour d’une rue. Le charme et l’identité de notre belle Alsace ! 🇲🇨🇫🇷🌺"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1502421865237602"
+  "fb": "104114048386912_1502421865237602",
+  "etape": {
+   "lieux": [
+    "Masevaux-Niederbruck"
+   ],
+   "date": "2026-09-02",
+   "titre": "De passage à Masevaux"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-08-28-je-passe-le-flambeau-du-rnj-alsace",
@@ -1083,7 +1457,11 @@
    "➡️ Direction 2027. Ensemble, cap sur la victoire à l’élection présidentielle ! 🇫🇷💪🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1498151208998001"
+  "fb": "104114048386912_1498151208998001",
+  "foyer": [
+   0.734,
+   0.131
+  ]
  },
  {
   "id": "2026-08-27-top-depart-pour-le-jardin-ephemere-2026-a",
@@ -1101,7 +1479,18 @@
    "#Mulhouse #JardinÉphémère #FolieFlore2026"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1497189312427524"
+  "fb": "104114048386912_1497189312427524",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-08-27",
+   "titre": "Inauguration du Jardin éphémère"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-08-26-en-avant-vers-la-victoire-marine-presidente",
@@ -1116,7 +1505,11 @@
    "👉🏻 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1496282372518218"
+  "fb": "104114048386912_1496282372518218",
+  "foyer": [
+   0.552,
+   0.499
+  ]
  },
  {
   "id": "2026-08-24-present-ce-dimanche-a-zillisheim-pour-commemorer-la",
@@ -1131,7 +1524,18 @@
    "Un moment de recueillement et de mémoire pour rendre hommage à ceux qui sont tombés et ne jamais oublier. 🕯️"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1494525079360614"
+  "fb": "104114048386912_1494525079360614",
+  "etape": {
+   "lieux": [
+    "Zillisheim"
+   ],
+   "date": "2026-08-23",
+   "titre": "Commémoration de la bataille du 19 août 1914"
+  },
+  "foyer": [
+   0.316,
+   0.351
+  ]
  },
  {
   "id": "2026-08-21-le-27-septembre-le-haut-rhin-elit-ses",
@@ -1148,7 +1552,11 @@
    "#Sénatoriales #Alsace #HautRhin #RN"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1491760682970387"
+  "fb": "104114048386912_1491760682970387",
+  "foyer": [
+   0.671,
+   0.504
+  ]
  },
  {
   "id": "2026-08-15-ce-samedi-15-aout-j-ai-pris-part",
@@ -1164,7 +1572,18 @@
    "Faire vivre leur mémoire, c’est transmettre notre histoire et ne jamais oublier leur sacrifice. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1486679296811859"
+  "fb": "104114048386912_1486679296811859",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-08-15",
+   "titre": "Cérémonie des Fusillés de Bourtzwiller"
+  },
+  "foyer": [
+   0.479,
+   0.614
+  ]
  },
  {
   "id": "2026-08-14-mobilises-derriere-la-candidature-de-marine-le-pen",
@@ -1178,7 +1597,11 @@
    "🇫🇷 Mobilisés derrière la candidature de Marine Le Pen ! marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1485471146932674"
+  "fb": "104114048386912_1485471146932674",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-30-tout-mon-soutien-a-matheo-basin-face-a",
@@ -1222,7 +1645,18 @@
    "Bravo aux forains et à toutes les équipes mobilisées pour faire vivre cette belle tradition populaire. Merci également aux forces de l’ordre et aux sapeurs-pompiers qui veillent à la sécurité de cet événement. 🎠"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1468471755299280"
+  "fb": "104114048386912_1468471755299280",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-26",
+   "titre": "Inauguration de la Foire Kermesse"
+  },
+  "foyer": [
+   0.35,
+   0.512
+  ]
  },
  {
   "id": "2026-07-22-jusqu-au-20-septembre-profitez-de-la-carte",
@@ -1238,7 +1672,11 @@
    "➡️ https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1465499832263139"
+  "fb": "104114048386912_1465499832263139",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-22-loi-d-urgence-agricole-stop-aux-mensonges-et",
@@ -1253,7 +1691,11 @@
    "Plutôt que de caricaturer nos agriculteurs et de nourrir l’agri-bashing, nous choisissons la vérité et la défense de notre souveraineté alimentaire. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1465292065617249"
+  "fb": "104114048386912_1465292065617249",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-20-securite-immigration-pouvoir-d-achat-baisse-des-impots",
@@ -1270,7 +1712,11 @@
    "➡️ adhesions.rassemblementnational.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1463901329089656"
+  "fb": "104114048386912_1463901329089656",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-19-je-vous-souhaite-une-excellente-journee-sous-les",
@@ -1284,7 +1730,11 @@
    "Je vous souhaite une excellente journée, sous les couleurs de notre belle ville de #Mulhouse ! 📸"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1462790089200780"
+  "fb": "104114048386912_1462790089200780",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-18-present-ce-samedi-a-mulhouse-pour-le-depart",
@@ -1300,7 +1750,18 @@
    "#TDF2026 #HautRhin"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1462248035921652"
+  "fb": "104114048386912_1462248035921652",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-18",
+   "titre": "Départ de la 14e étape du Tour de France"
+  },
+  "foyer": [
+   0.347,
+   0.371
+  ]
  },
  {
   "id": "2026-07-18-que-ce-soit-au-niveau-local-a-mulhouse",
@@ -1317,7 +1778,11 @@
    "Les faits parlent d’eux-mêmes…"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1461840469295742"
+  "fb": "104114048386912_1461840469295742",
+  "foyer": [
+   0.248,
+   0.202
+  ]
  },
  {
   "id": "2026-07-17-present-a-la-premiere-rencontre-de-l-atelier",
@@ -1331,7 +1796,11 @@
    "🏠 Présent à la première rencontre de l’atelier-projet consacré au Programme Local de l’Habitat. Il faut défendre un logement accessible aux familles et aux seniors, favoriser l’accession à la propriété et accompagner la rénovation des logements sans pénaliser les propriétaires."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1461079112705211"
+  "fb": "104114048386912_1461079112705211",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-16-avec-marine-le-pen-et-jordan-bardella-nous",
@@ -1348,7 +1817,11 @@
    "✅ Rejoignez-nous : adhesions.rassemblementnational.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1460558322757290"
+  "fb": "104114048386912_1460558322757290",
+  "foyer": [
+   0.713,
+   0.467
+  ]
  },
  {
   "id": "2026-07-16-pour-la-france-la-renaissance",
@@ -1362,7 +1835,11 @@
    "🇫🇷 Pour la France, la Renaissance\nParticipez à la victoire de Marine Le Pen \n👉🏻marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1460344336112022"
+  "fb": "104114048386912_1460344336112022",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-15-le-rassemblement-national-a-le-ticket-le-plus",
@@ -1378,7 +1855,11 @@
    "👉🏻 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1459638509515938"
+  "fb": "104114048386912_1459638509515938",
+  "foyer": [
+   0.528,
+   0.532
+  ]
  },
  {
   "id": "2026-07-15-quelle-honte-pour-notre-circonscription",
@@ -1397,7 +1878,11 @@
    "Rejoignez-nous : marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1459321612880961"
+  "fb": "104114048386912_1459321612880961",
+  "foyer": [
+   0.838,
+   0.279
+  ]
  },
  {
   "id": "2026-07-14-passage-aujourd-hui-au-distributeur-de-la-ferme",
@@ -1413,7 +1898,18 @@
    "Consommer local, c’est encourager les circuits courts, préserver notre agriculture et faire vivre notre territoire."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1458790592934063"
+  "fb": "104114048386912_1458790592934063",
+  "etape": {
+   "lieux": [
+    "Zimmersheim"
+   ],
+   "date": "2026-07-14",
+   "titre": "Au distributeur de la Ferme Fischer"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-14-retour-en-images-sur-la-ceremonie-patriotique-organisee",
@@ -1428,7 +1924,18 @@
    "Un moment de rassemblement et de recueillement pour rendre hommage à celles et ceux qui servent la France et pour réaffirmer notre attachement aux valeurs de la République, de la liberté et de la fraternité."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1458528062960316"
+  "fb": "104114048386912_1458528062960316",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-14",
+   "titre": "Cérémonie de la Fête nationale"
+  },
+  "foyer": [
+   0.453,
+   0.505
+  ]
  },
  {
   "id": "2026-07-13-j-ai-participe-a-la-ceremonie-commemorant-les",
@@ -1443,7 +1950,18 @@
    "Un moment de mémoire qui rappelle que l'affaire Dreyfus demeure un symbole de la victoire du Droit et de la Vérité, ainsi que des valeurs de justice, de liberté et de notre République. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1458168356329620"
+  "fb": "104114048386912_1458168356329620",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-13",
+   "titre": "Hommage au capitaine Dreyfus"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-12-on-termine-ce-week-end-interregional-par-un",
@@ -1458,7 +1976,18 @@
    "Plus que jamais, nous sommes prêts ! \nRejoignez-nous et participez à l’alternance sur : marinelepen.com 🚀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1457232689756520"
+  "fb": "104114048386912_1457232689756520",
+  "etape": {
+   "lieux": [
+    "Nancy"
+   ],
+   "date": "2026-07-12",
+   "titre": "Week-end interrégional RNJ"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-12-soiree-de-cohesion-a-l-occasion-du-week",
@@ -1476,7 +2005,11 @@
    "👉🏻 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1457086036437852"
+  "fb": "104114048386912_1457086036437852",
+  "foyer": [
+   0.478,
+   0.507
+  ]
  },
  {
   "id": "2026-07-12-week-end-interregional-rnj",
@@ -1494,7 +2027,11 @@
    "Ensemble, cap sur 2027 ! 🚀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1456908709788918"
+  "fb": "104114048386912_1456908709788918",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-10-la-campagne-presidentielle-est-lancee",
@@ -1511,7 +2048,11 @@
    "#Marine2027 #5èmecirco68"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1455647806581675"
+  "fb": "104114048386912_1455647806581675",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-10-oui-a-la-fete-non-aux-violences-aux",
@@ -1527,7 +2068,11 @@
    "La fête, oui. Le désordre, non. #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1455467346599721"
+  "fb": "104114048386912_1455467346599721",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-08-avant-chaque-election-lr-renaissance-et-horizons-promettent",
@@ -1544,7 +2089,11 @@
    "Rejoignez-nous et soutenez notre campagne présidentielle qui commence sur :  marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1453912770088512"
+  "fb": "104114048386912_1453912770088512",
+  "foyer": [
+   0.531,
+   0.651
+  ]
  },
  {
   "id": "2026-07-08-ce-mardi-grand-rassemblement-patriotique-a-wittelsheim-avec",
@@ -1561,7 +2110,18 @@
    "Rejoignez-nous : marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1453567066789749"
+  "fb": "104114048386912_1453567066789749",
+  "etape": {
+   "lieux": [
+    "Wittelsheim"
+   ],
+   "date": "2026-07-07",
+   "titre": "Rassemblement avec Sébastien Chenu"
+  },
+  "foyer": [
+   0.513,
+   0.516
+  ]
  },
  {
   "id": "2026-07-07-pour-la-france-la-renaissance",
@@ -1576,7 +2136,11 @@
    "Rejoignez-nous et soutenez notre campagne présidentielle qui commence sur : marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1453175833495539"
+  "fb": "104114048386912_1453175833495539",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-07-les-clowns-de-lfi-en-action",
@@ -1591,7 +2155,11 @@
    "#RN #LFI #Wittelsheim #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1452617183551404"
+  "fb": "104114048386912_1452617183551404",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-06-je-me-suis-engage-en-2015-pour-des",
@@ -1607,7 +2175,11 @@
    "Plus que jamais. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1452319976914458"
+  "fb": "104114048386912_1452319976914458",
+  "foyer": [
+   0.451,
+   0.517
+  ]
  },
  {
   "id": "2026-07-05-belle-ambiance-hier-soir-a-morschwiller-le-bas",
@@ -1624,7 +2196,19 @@
    "CIS Brunstatt-Didenheim Mairie de Brunstatt-Didenheim Morschwiller-le-Bas"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1450904673722655"
+  "fb": "104114048386912_1450904673722655",
+  "etape": {
+   "lieux": [
+    "Morschwiller-le-Bas",
+    "Brunstatt-Didenheim"
+   ],
+   "date": "2026-07-04",
+   "titre": "Morschwiller Plage et bal des sapeurs-pompiers"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-04-j-ai-eu-le-plaisir-d-assister-a",
@@ -1640,7 +2224,11 @@
    "Merci à l’Afut Sud-Alsace et aux intervenants pour la qualité de cette présentation."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1450286540451135"
+  "fb": "104114048386912_1450286540451135",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-04-a-mulhouse-les-lecteurs-de-frontieres-sont-nombreux",
@@ -1654,7 +2242,11 @@
    "À #Mulhouse, les lecteurs de Frontières sont nombreux. Pourtant, la nouvelle majorité poursuit la même politique que l’ancienne : tapis rouge aux écolos-wokistes."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1449967740483015"
+  "fb": "104114048386912_1449967740483015",
+  "foyer": [
+   0.327,
+   0.508
+  ]
  },
  {
   "id": "2026-07-03-present-aux-jeudis-du-parc-pour-une-belle",
@@ -1668,7 +2260,18 @@
    "🌳🎶 Présent aux Jeudis du Parc pour une belle soirée conviviale et estivale, rythmée par l’orchestre Les Arcs-en-Ciel ! ☀️ #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1449128357233620"
+  "fb": "104114048386912_1449128357233620",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-03",
+   "titre": "Les Jeudis du Parc"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-02-ravi-d-avoir-participe-a-l-assemblee-generale",
@@ -1682,7 +2285,18 @@
    "Ravi d’avoir participé à l’Assemblée Générale du Technopole Mulhouse. Un bilan 2025 riche en initiatives au service de l’innovation, de l’entrepreneuriat et du développement économique de notre territoire. Bravo à toute l’équipe pour son engagement !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1448203410659448"
+  "fb": "104114048386912_1448203410659448",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-02",
+   "titre": "Assemblée générale du Technopole"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-07-01-heureux-d-avoir-ete-present-a-cet-evenement",
@@ -1698,7 +2312,18 @@
    "Bravo à toutes celles et ceux qui se sont mobilisés ! 👏🏻 #Mulhouse Association Jeun'èse Cité"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1447617394051383"
+  "fb": "104114048386912_1447617394051383",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-07-01",
+   "titre": "Prévention du protoxyde d’azote"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-07-01-il-y-a-deux-ans-les-macronistes-appelaient",
@@ -1714,7 +2339,11 @@
    "➡️ https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1447379330741856"
+  "fb": "104114048386912_1447379330741856",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-06-27-voici-quelques-uns-des-votes-de-notre-groupe",
@@ -1732,7 +2361,11 @@
    "🇫🇷 Agir avec bon sens, défendre nos habitants et préparer l'avenir : telle est notre ligne de conduite."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1443913154421807"
+  "fb": "104114048386912_1443913154421807",
+  "foyer": [
+   0.688,
+   0.798
+  ]
  },
  {
   "id": "2026-06-26-halte-aux-provocations-anti-flics-avec-l-argent",
@@ -1750,7 +2383,11 @@
    "#mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1443178054495317"
+  "fb": "104114048386912_1443178054495317",
+  "foyer": [
+   0.397,
+   0.332
+  ]
  },
  {
   "id": "2026-06-23-j-ai-vote-pour-renforcer-la-lutte-contre",
@@ -1765,7 +2402,11 @@
    "#M2A"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1440356414777481"
+  "fb": "104114048386912_1440356414777481",
+  "foyer": [
+   0.736,
+   0.302
+  ]
  },
  {
   "id": "2026-06-23-j-ai-vote-contre-l-augmentation-des-tarifs",
@@ -1780,7 +2421,11 @@
    "#M2A"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1440190291460760"
+  "fb": "104114048386912_1440190291460760",
+  "foyer": [
+   0.736,
+   0.302
+  ]
  },
  {
   "id": "2026-06-22-soutenir-le-pouvoir-d-achat-c-est-aussi",
@@ -1795,7 +2440,11 @@
    "#M2A"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1439860678160388"
+  "fb": "104114048386912_1439860678160388",
+  "foyer": [
+   0.75,
+   0.397
+  ]
  },
  {
   "id": "2026-06-22-j-ai-vote-contre-la-suppression-d-un",
@@ -1810,7 +2459,11 @@
    "#M2A"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1439815821498207"
+  "fb": "104114048386912_1439815821498207",
+  "foyer": [
+   0.751,
+   0.396
+  ]
  },
  {
   "id": "2026-06-21-fier-d-avoir-assiste-a-la-remise-des",
@@ -1827,7 +2480,18 @@
    "Merci aux organisateurs et à tous ceux qui ont contribué à la réussite de cette belle première édition à Mulhouse 🙌🏻✨"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1438908648255591"
+  "fb": "104114048386912_1438908648255591",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-06-21",
+   "titre": "Babolat French Para Badminton"
+  },
+  "foyer": [
+   0.689,
+   0.31
+  ]
  },
  {
   "id": "2026-06-21-en-2026-laisser-des-patients-des-residents-d",
@@ -1855,7 +2519,18 @@
    "Belle découverte à l’exposition de Stefart’ny et 2RIL à la Cour des Arts à Brunstatt-Didenheim. Deux univers artistiques singuliers, riches en couleurs, créativité et émotions. 🎨✨"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1438635798282876"
+  "fb": "104114048386912_1438635798282876",
+  "etape": {
+   "lieux": [
+    "Brunstatt-Didenheim"
+   ],
+   "date": "2026-06-21",
+   "titre": "Exposition à la Cour des Arts"
+  },
+  "foyer": [
+   0.733,
+   0.309
+  ]
  },
  {
   "id": "2026-06-18-present-aujourd-hui-a-mulhouse-pour-la-ceremonie",
@@ -1870,7 +2545,18 @@
    "Un moment de mémoire pour rendre hommage à celles et ceux qui ont choisi la Résistance et défendu la liberté de la France."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1436373155175807"
+  "fb": "104114048386912_1436373155175807",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-06-18",
+   "titre": "Cérémonie de l’Appel du 18 juin"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-06-18-avec-marine-le-pen-et-jordan-bardella-les",
@@ -1888,7 +2574,11 @@
    "➡️ https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1436046791875110"
+  "fb": "104114048386912_1436046791875110",
+  "foyer": [
+   0.07,
+   0.661
+  ]
  },
  {
   "id": "2026-06-18-au-salon-des-communes-et-des-intercommunalites-du",
@@ -1902,7 +2592,11 @@
    "🇫🇷 Au Salon des Communes et des Intercommunalités du Haut-Rhin, à la rencontre des élus et des acteurs locaux. Parce que l’avenir de nos territoires se construit au plus près du terrain. 🏘️"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1436010691878720"
+  "fb": "104114048386912_1436010691878720",
+  "foyer": [
+   0.728,
+   0.381
+  ]
  },
  {
   "id": "2026-06-17-ne-sacrifions-pas-les-centres-de-soins-non",
@@ -1921,7 +2615,11 @@
    "🇫🇷 Le Rassemblement National fera de l'accès aux soins une priorité et défendra les structures qui soulagent les urgences et répondent aux besoins des habitants."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1435442585268864"
+  "fb": "104114048386912_1435442585268864",
+  "foyer": [
+   0.713,
+   0.201
+  ]
  },
  {
   "id": "2026-06-17-le-compte-a-rebours-du-redressement-a-commence",
@@ -1937,7 +2635,11 @@
    "👉🏻 Adhérez au RN : https://adhesions.rassemblementnational.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1435199761959813"
+  "fb": "104114048386912_1435199761959813",
+  "foyer": [
+   0.44,
+   0.466
+  ]
  },
  {
   "id": "2026-06-16-en-tant-qu-elu-local-de-terrain-et",
@@ -1953,7 +2655,11 @@
    "Je représente aussi une nouvelle génération d'élus locaux qui choisit l'engagement, avec la volonté d'agir concrètement pour nos communes et l'avenir de notre territoire.  🚀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1434422625370860"
+  "fb": "104114048386912_1434422625370860",
+  "foyer": [
+   0.497,
+   0.436
+  ]
  },
  {
   "id": "2026-06-14-derriere-le-drame-de-lyhanna-il-y-a",
@@ -1969,7 +2675,11 @@
    "➡️ https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1432905802189209"
+  "fb": "104114048386912_1432905802189209",
+  "foyer": [
+   0.845,
+   0.269
+  ]
  },
  {
   "id": "2026-06-14-heureux-d-avoir-ete-present-au-concert-de",
@@ -1986,7 +2696,18 @@
    "Harmonie Fanfare Liberté 1924 Bruebach"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1432742835538839"
+  "fb": "104114048386912_1432742835538839",
+  "etape": {
+   "lieux": [
+    "Bruebach"
+   ],
+   "date": "2026-06-14",
+   "titre": "Concert de l’Amitié"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-06-14-reaction-apres-l-article-d-aujourd-hui-becht",
@@ -2000,7 +2721,11 @@
    "🗞️💨 Réaction après l’article d’aujourd’hui : Becht fuit l’Alsace."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1432583252221464"
+  "fb": "104114048386912_1432583252221464",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-06-13-present-a-la-fete-de-la-musique-de",
@@ -2015,7 +2740,18 @@
    "Une superbe soirée placée sous le signe de la musique, du partage et de la convivialité 🎸🎤🎻. Merci aux artistes, aux bénévoles et à tous les participants pour cette belle ambiance sur la place de la Mairie !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1431938122285977"
+  "fb": "104114048386912_1431938122285977",
+  "etape": {
+   "lieux": [
+    "Zillisheim"
+   ],
+   "date": "2026-06-13",
+   "titre": "Fête de la musique"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-06-13-action-collage-dans-la-5eme-circonscription-du-haut",
@@ -2030,7 +2766,11 @@
    "🇫🇷 Rejoignez le 1er parti d’Alsace : https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1431549342324855"
+  "fb": "104114048386912_1431549342324855",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-06-08-j-ai-assiste-au-vernissage-de-l-exposition",
@@ -2044,7 +2784,18 @@
    "🎞️ J’ai assisté au vernissage de l’exposition « PEP X BPM : Sédimentation(s) » le 6 juin 2026 à la Bibliothèque Grand’rue de #Mulhouse."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1427309652748824"
+  "fb": "104114048386912_1427309652748824",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-06-06",
+   "titre": "Vernissage à la bibliothèque Grand’rue"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-06-06-j-ai-eu-le-plaisir-d-assister-aux",
@@ -2058,7 +2809,18 @@
    "J’ai eu le plaisir d’assister, aux côtés de Christelle Ritz, au concert de l’Orchestre Les Arcs en Ciel – Réseau Démos à #Mulhouse. Un beau moment de partage, porté par le talent et l’engagement de ces jeunes musiciens. 🎶👏🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1425746756238447"
+  "fb": "104114048386912_1425746756238447",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-06-06",
+   "titre": "Concert de l’orchestre Les Arcs en Ciel"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-06-06-notre-groupe-etait-present-lors-du-conseil-municipal",
@@ -2086,7 +2848,11 @@
    "Soutien total aux surveillants pénitentiaires blessés dans cette attaque d’une extrême gravité. Cette nouvelle agression démontre l’urgence de rétablir l’autorité de l’État dans nos prisons et d’appliquer une véritable fermeté face aux détenus les plus dangereux."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1423954036417719"
+  "fb": "104114048386912_1423954036417719",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-31-les-honnetes-gens-paient-pendant-que-les-voyous",
@@ -2102,7 +2868,11 @@
    "#Mulhouse #PSGARS"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1420132330133223"
+  "fb": "104114048386912_1420132330133223",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-31-de-passage-a-metz-en-tant-que-coordinateur",
@@ -2120,7 +2890,18 @@
    "🇫🇷 La dynamique est lancée. Plus que jamais, la jeunesse patriote est mobilisée et prête à relever les défis qui l’attendent. En avant pour la France !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1420115940134862"
+  "fb": "104114048386912_1420115940134862",
+  "etape": {
+   "lieux": [
+    "Metz"
+   ],
+   "date": "2026-05-31",
+   "titre": "Première soirée du RNJ Moselle"
+  },
+  "foyer": [
+   0.527,
+   0.445
+  ]
  },
  {
   "id": "2026-05-31-mulhouse-vers-une-hausse-des-impots",
@@ -2134,7 +2915,11 @@
    "🚨 #Mulhouse : Vers une hausse des impôts ? Le Rassemblement Pour Mulhouse tire la sonnette d’alarme ! »"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1419834343496355"
+  "fb": "104114048386912_1419834343496355",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-30-bravo-aux-participants-du-canon-francais-a-colmar",
@@ -2150,7 +2935,11 @@
    "Ils haïssent la France et rêvent de la remplacer. Nous, nous la défendons : musique, gastronomie, partage et fierté. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1419319713547818"
+  "fb": "104114048386912_1419319713547818",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-29-crise-a-l-orchestre-national-de-mulhouse",
@@ -2169,7 +2958,11 @@
    "#OrchestreNationalDeMulhouse #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1418284333651356"
+  "fb": "104114048386912_1418284333651356",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-29-lors-du-conseil-municipal-de-mulhouse-du-28",
@@ -2189,7 +2982,11 @@
    "🇫🇷 N'hésitez pas à suivre l'actualité et les interventions de notre groupe : https://www.rassemblementpourmulhouse.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1417946990351757"
+  "fb": "104114048386912_1417946990351757",
+  "foyer": [
+   0.335,
+   0.16
+  ]
  },
  {
   "id": "2026-05-28-sante-a-mulhouse-madame-million-quel-camp-choisissez",
@@ -2207,7 +3004,11 @@
    "#Santé #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1417408667072256"
+  "fb": "104114048386912_1417408667072256",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-28-reunion-du-conseil-municipal-de-mulhouse-cet-apres",
@@ -2239,7 +3040,11 @@
    "▶️ Rejoignez le 1er parti de France : https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1416500433829746"
+  "fb": "104114048386912_1416500433829746",
+  "foyer": [
+   0.418,
+   0.57
+  ]
  },
  {
   "id": "2026-05-26-heureux-d-avoir-assiste-a-la-finale-du",
@@ -2256,7 +3061,18 @@
    "#Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1415717430574713"
+  "fb": "104114048386912_1415717430574713",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-26",
+   "titre": "Finale du Startup Weekend"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-05-26-present-au-vernissage-de-l-exposition-dix-versions",
@@ -2271,7 +3087,18 @@
    "Une belle mise en lumière du talent des artistes du collectif Le Village. 👏🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1415488677264255"
+  "fb": "104114048386912_1415488677264255",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-26",
+   "titre": "Vernissage de l’exposition « Dix versions »"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-05-24-de-passage-place-de-la-reunion-a-mulhouse",
@@ -2285,7 +3112,18 @@
    "De passage place de la Réunion à #Mulhouse 🚗\nBelle exposition de voitures Panhard et Levassor ❤️\nUn vrai plaisir pour les passionnés d’anciennes !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1413880174091772"
+  "fb": "104114048386912_1413880174091772",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-24",
+   "titre": "Voitures Panhard et Levassor, place de la Réunion"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-05-24-heureux-d-avoir-participe-ce-dimanche-de-pentecote",
@@ -2300,7 +3138,18 @@
    "FC Morschwiller le Bas Morschwiller-le-Bas"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1413684834111306"
+  "fb": "104114048386912_1413684834111306",
+  "etape": {
+   "lieux": [
+    "Morschwiller-le-Bas"
+   ],
+   "date": "2026-05-24",
+   "titre": "Braderie et marché aux puces du Football Club"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-05-21-strasbourg-deux-dedicaces-deux-realites-bien-differentes",
@@ -2318,7 +3167,11 @@
    "🚀 Rejoignez la dynamique : https://adhesions.rassemblementnational.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1411399037673219"
+  "fb": "104114048386912_1411399037673219",
+  "foyer": [
+   0.13,
+   0.246
+  ]
  },
  {
   "id": "2026-05-21-retour-sur-une-belle-soiree-d-echanges-a",
@@ -2335,7 +3188,18 @@
    "#RNJ #RNJAlsace"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1411088151037641"
+  "fb": "104114048386912_1411088151037641",
+  "etape": {
+   "lieux": [
+    "Strasbourg"
+   ],
+   "date": "2026-05-21",
+   "titre": "Soirée avec Pierre-Romain Thionnet"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-05-20-commissions-reunies-puis-reunion-de-groupe-du-rassemblement",
@@ -2349,7 +3213,11 @@
    "✍🏻 Commissions réunies puis réunion de groupe du Rassemblement Pour Mulhouse pour préparer le prochain conseil municipal.\nMobilisés pour #Mulhouse et pour défendre les Mulhousiens avec proximité et action. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1410152291131227"
+  "fb": "104114048386912_1410152291131227",
+  "foyer": [
+   0.469,
+   0.558
+  ]
  },
  {
   "id": "2026-05-19-on-nous-repete-qu-il-n-y-a",
@@ -2395,7 +3263,11 @@
    "Allez voir ce film !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1407897784690011"
+  "fb": "104114048386912_1407897784690011",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-17-tout-comprendre-sur-le-vote-des-deputes-rassemblement",
@@ -2419,7 +3291,11 @@
    "Notre objectif : faire de la France un moteur mondial de l’innovation thérapeutique pédiatrique."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1407663611380095"
+  "fb": "104114048386912_1407663611380095",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-17-tres-belle-fete-du-pain-ce-samedi-a",
@@ -2436,7 +3312,18 @@
    "#BrunstattDidenheim Mairie de Brunstatt-Didenheim"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1407595828053540"
+  "fb": "104114048386912_1407595828053540",
+  "etape": {
+   "lieux": [
+    "Brunstatt-Didenheim"
+   ],
+   "date": "2026-05-16",
+   "titre": "Fête du pain"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-16-j-ai-eu-le-plaisir-d-assister-a",
@@ -2452,7 +3339,18 @@
    "Après le spectacle, nous avons parcouru le Festival des Cocktails, découvert les différents stands et fait un passage au régiment de marche du Tchad ainsi qu’au Groupe Auto/Moto Larger à l’occasion du SlowUp Sundgau. 🪖🚗🚲\nNous avons également admiré les œuvres des artistes de la m2A. 🎭"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1407116574768132"
+  "fb": "104114048386912_1407116574768132",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-16",
+   "titre": "Inauguration de la foire de Mulhouse"
+  },
+  "foyer": [
+   0.423,
+   0.552
+  ]
  },
  {
   "id": "2026-05-09-heureux-d-avoir-participe-avec-christelle-ritz-aujourd",
@@ -2469,7 +3367,18 @@
    "#Mulhouse Association des commerçants et professionnels Mulhouse Franklin"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1400938198719303"
+  "fb": "104114048386912_1400938198719303",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-09",
+   "titre": "Les Printemps mulhousiens"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-09-promesse-tenue-le-rassemblement-national-a-vote-pour",
@@ -2484,7 +3393,11 @@
    "Et oui, comme Marine Le Pen l’a promis, nous rendrons l’Alsace aux Alsaciens ! 🇲🇨🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1400744772071979"
+  "fb": "104114048386912_1400744772071979",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-08-je-me-suis-rendu-aujourd-hui-a-la",
@@ -2500,7 +3413,18 @@
    "Félicitations également à l’Harmonie Fanfare de Bruebach pour cette très belle aubade. 🎶🎺"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1400232432123213"
+  "fb": "104114048386912_1400232432123213",
+  "etape": {
+   "lieux": [
+    "Bruebach"
+   ],
+   "date": "2026-05-08",
+   "titre": "Cérémonie du 8 mai"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-08-j-ai-participe-ce-jour-a-la-ceremonie",
@@ -2516,7 +3440,18 @@
    "Merci aux anciens combattants, aux porte-drapeaux, aux associations patriotiques, ainsi qu’aux jeunes de la Préparation Militaire Marine de Belfort et aux élèves de la Classe de Défense du Collège Lycée Épiscopal pour leur participation à ce devoir de mémoire. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1400062395473550"
+  "fb": "104114048386912_1400062395473550",
+  "etape": {
+   "lieux": [
+    "Zillisheim"
+   ],
+   "date": "2026-05-08",
+   "titre": "Cérémonie du 8 mai"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-08-j-etais-present-ce-8-mai-a-la",
@@ -2533,7 +3468,18 @@
    "🤝🏻 Ravi d’avoir pu échanger ensuite avec de nombreux riverains."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1399958328817290"
+  "fb": "104114048386912_1399958328817290",
+  "etape": {
+   "lieux": [
+    "Rixheim"
+   ],
+   "date": "2026-05-08",
+   "titre": "Cérémonie du 8 mai"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-08-ce-matin-a-mulhouse-s-est-tenue-la",
@@ -2548,7 +3494,18 @@
    "Merci aux Jeunes du Souvenir Français pour leur engagement en faveur du devoir de mémoire, ainsi qu’aux porte-drapeaux pour leur fidèle mobilisation."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1399941752152281"
+  "fb": "104114048386912_1399941752152281",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-08",
+   "titre": "Cérémonie du 8 mai"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-05-04-en-cette-journee-internationale-des-pompiers-rendons-hommage",
@@ -2562,7 +3519,11 @@
    "🇫🇷 En cette journée internationale des pompiers, rendons hommage à ces héros du quotidien, volontaires comme professionnels, engagés au service de la France et des Français."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1396833265796463"
+  "fb": "104114048386912_1396833265796463",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-05-03-j-etais-present-a-la-cour-des-arts",
@@ -2577,7 +3538,18 @@
    "Un très beau moment. #BrunstattDidenheim"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1395824902563966"
+  "fb": "104114048386912_1395824902563966",
+  "etape": {
+   "lieux": [
+    "Brunstatt-Didenheim"
+   ],
+   "date": "2026-05-03",
+   "titre": "Exposition « Portraits de femmes »"
+  },
+  "foyer": [
+   0.324,
+   0.469
+  ]
  },
  {
   "id": "2026-05-03-mobilisation-sur-la-5e-circonscription-du-haut-rhin",
@@ -2591,7 +3563,11 @@
    "Mobilisation sur la 5e circonscription du Haut-Rhin : face à la flambée des prix du carburant, baissons les taxes ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1395713725908417"
+  "fb": "104114048386912_1395713725908417",
+  "foyer": [
+   0.674,
+   0.421
+  ]
  },
  {
   "id": "2026-05-02-nous-etions-presents-a-place-de-la-reunion",
@@ -2607,7 +3583,18 @@
    "#Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1395194059293717"
+  "fb": "104114048386912_1395194059293717",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-05-02",
+   "titre": "Triplé du Volley Mulhouse Alsace"
+  },
+  "foyer": [
+   0.57,
+   0.604
+  ]
  },
  {
   "id": "2026-05-01-en-2027-nous-gouvernerons-pour-la-france-du",
@@ -2623,7 +3610,11 @@
    "#FêteDeLaNation #1erMai"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1394439236035866"
+  "fb": "104114048386912_1394439236035866",
+  "foyer": [
+   0.619,
+   0.402
+  ]
  },
  {
   "id": "2026-05-01-tres-forte-mobilisation-aujourd-hui-a-macon-pour",
@@ -2640,7 +3631,11 @@
    "#FêteDeLaNation #1erMai"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1394311882715268"
+  "fb": "104114048386912_1394311882715268",
+  "foyer": [
+   0.896,
+   0.452
+  ]
  },
  {
   "id": "2026-04-30-merci-a-gilles-pennelle-pour-son-intervention-lors",
@@ -2655,7 +3650,11 @@
    "#RNJ #RNJAlsace"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1393127386167051"
+  "fb": "104114048386912_1393127386167051",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-04-26-present-aujourd-hui-au-centre-de-readaptation-de",
@@ -2670,7 +3669,18 @@
    "Une belle mobilisation solidaire au profit de Un petit truc en plus. 🚴‍♂️"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1390141679798955"
+  "fb": "104114048386912_1390141679798955",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-04-26",
+   "titre": "Mulhouse Solid’air Tours"
+  },
+  "foyer": [
+   0.495,
+   0.453
+  ]
  },
  {
   "id": "2026-04-26-present-ce-matin-au-square-du-general-de",
@@ -2685,7 +3695,18 @@
    "Un devoir de mémoire essentiel."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1389937999819323"
+  "fb": "104114048386912_1389937999819323",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-04-26",
+   "titre": "Journée du souvenir de la Déportation"
+  },
+  "foyer": [
+   0.695,
+   0.425
+  ]
  },
  {
   "id": "2026-04-25-ce-matin-sur-le-marche-de-mulhouse-mobilisation",
@@ -2700,7 +3721,18 @@
    "⛽️ Agir concrètement pour le pouvoir d’achat des Français passe par une baisse des taxes."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1388902689922854"
+  "fb": "104114048386912_1388902689922854",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-04-25",
+   "titre": "Sur le marché de Mulhouse"
+  },
+  "foyer": [
+   0.496,
+   0.436
+  ]
  },
  {
   "id": "2026-04-24-face-a-la-flambee-des-prix-baissons-les",
@@ -2716,7 +3748,18 @@
    "Merci pour votre accueil et vos échanges. 🤝🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1388239273322529"
+  "fb": "104114048386912_1388239273322529",
+  "etape": {
+   "lieux": [
+    "Rixheim"
+   ],
+   "date": "2026-04-23",
+   "titre": "À la rencontre des habitants"
+  },
+  "foyer": [
+   0.668,
+   0.292
+  ]
  },
  {
   "id": "2026-04-19-cambriolage-hier-soir-a-la-boulangerie-de-morschwiller",
@@ -2732,7 +3775,11 @@
    "Cet événement rappelle une nouvelle fois la nécessité de lutter fermement contre la délinquance et de protéger ceux qui travaillent au quotidien pour nos communes."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1384200830393040"
+  "fb": "104114048386912_1384200830393040",
+  "foyer": [
+   0.474,
+   0.804
+  ]
  },
  {
   "id": "2026-04-13-present-sur-la-5eme-circonscription-du-haut-rhin",
@@ -2748,7 +3795,19 @@
    "Puis direction le 39e Salon International de la Photo de Riedisheim 📸✨\nUn bel événement à découvrir jusqu’au 19 avril !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1379165967563193"
+  "fb": "104114048386912_1379165967563193",
+  "etape": {
+   "lieux": [
+    "Rixheim",
+    "Riedisheim"
+   ],
+   "date": "2026-04-12",
+   "titre": "Concert de printemps et Salon de la photo"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-04-12-present-a-cette-exposition-de-jerome-cotin-a",
@@ -2762,7 +3821,18 @@
    "Présent à cette exposition de Jérôme Cotin à la Cour des Arts de Brunstatt, j’ai pu apprécier un travail minutieux et original, où des matériaux du quotidien sont sublimés avec créativité. Une belle démonstration de savoir-faire et d’exigence artistique. 🎨"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1378398050973318"
+  "fb": "104114048386912_1378398050973318",
+  "etape": {
+   "lieux": [
+    "Brunstatt-Didenheim"
+   ],
+   "date": "2026-04-12",
+   "titre": "Exposition de Jérôme Cotin"
+  },
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-04-12-j-etais-present-a-l-inauguration-du-marche",
@@ -2777,7 +3847,18 @@
    "Un grand bravo pour l’organisation et le travail réalisé 👏🏻🌳🌺🦩"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1378261304320326"
+  "fb": "104114048386912_1378261304320326",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-04-12",
+   "titre": "Marché aux plantes du Parc zoologique"
+  },
+  "foyer": [
+   0.516,
+   0.411
+  ]
  },
  {
   "id": "2026-04-11-au-dernier-conseil-municipal-je-suis-intervenu-sur",
@@ -2793,7 +3874,11 @@
    "✅ Nous soutenons cette démarche et j’ai également demandé qu’un bilan précis soit présenté, afin d’évaluer concrètement les résultats pour les jeunes mulhousiens. 📁"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1377774224369034"
+  "fb": "104114048386912_1377774224369034",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-04-11-double-discours-double-jeu",
@@ -2812,7 +3897,11 @@
    "Les Alsaciens ne sont pas dupes 👀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1377573917722398"
+  "fb": "104114048386912_1377573917722398",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-04-11-tour-de-france-2026-a-mulhouse",
@@ -2828,7 +3917,11 @@
    "Une fierté pour Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1377502354396221"
+  "fb": "104114048386912_1377502354396221",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-04-09-mulhouse-les-elus-s-augmentent-de-20-lara",
@@ -2842,7 +3935,11 @@
    "#Mulhouse : les élus s’augmentent de +20 %, Lara Million s’offre +51 %"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1376237764522680"
+  "fb": "104114048386912_1376237764522680",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-04-08-grande-victoire-pour-l-alsace",
@@ -2861,7 +3958,11 @@
    "#Alsace #RN #Victoire"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1375532387926551"
+  "fb": "104114048386912_1375532387926551",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-04-08-8-avril-journee-nationale-des-ambulanciers",
@@ -2883,7 +3984,11 @@
    "#Ambulanciers #Grève8Avril #Soutien"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1375144037965386"
+  "fb": "104114048386912_1375144037965386",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-04-07-ce-soir-installation-du-conseil-d-agglomeration-de",
@@ -2900,7 +4005,11 @@
    "#M2A #Mulhouse #Wittelsheim #MulhouseAlsaceAgglomération"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1374813397998450"
+  "fb": "104114048386912_1374813397998450",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-04-05-joyeuses-et-belles-fetes-de-paques-a-toutes",
@@ -2916,7 +4025,11 @@
    "Que Pâques apporte à chacun paix, réconfort et confiance en l’avenir."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1372744474872009"
+  "fb": "104114048386912_1372744474872009",
+  "foyer": [
+   0.781,
+   0.494
+  ]
  },
  {
   "id": "2026-04-01-les-francais-paient-le-prix-fort-pendant-que",
@@ -2932,7 +4045,11 @@
    "💥 Moins de taxes, plus de souffle pour les Français."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1369820991831024"
+  "fb": "104114048386912_1369820991831024",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-03-30-apres-10-ans-d-attaques-repetees-contre-le",
@@ -2948,7 +4065,11 @@
    "▶️ Adhérez au RN : https://adhesions.rassemblementnational.fr/"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1368198928659897"
+  "fb": "104114048386912_1368198928659897",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-03-28-bravo-aux-mulhousiennes",
@@ -2962,7 +4083,11 @@
    "Bravo aux Mulhousiennes ! 👏🏻\nVainqueurs de la coupe de France 2026 ! 🏐\nVolley Mulhouse Alsace #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1366852815461175"
+  "fb": "104114048386912_1366852815461175",
+  "foyer": [
+   0.538,
+   0.367
+  ]
  },
  {
   "id": "2026-03-28-suite-aux-declarations-du-maire-nous-avons-recu",
@@ -2979,7 +4104,11 @@
    "C’est en agissant avec transparence et équité que nous honorons leur confiance et que nous faisons vivre une véritable démocratie."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1366636218816168"
+  "fb": "104114048386912_1366636218816168",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-03-28-ce-vendredi-27-mars-j-ai-eu-l",
@@ -2996,7 +4125,11 @@
    "Nous sommes prêts. 🚀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1366473908832399"
+  "fb": "104114048386912_1366473908832399",
+  "foyer": [
+   0.416,
+   0.357
+  ]
  },
  {
   "id": "2026-03-24-soutien-entier-a-fabrice-leggeri-cible-par-des",
@@ -3010,7 +4143,11 @@
    "Soutien entier à Fabrice Leggeri, ciblé par des poursuites d’associations d’extrême gauche."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1363141549165635"
+  "fb": "104114048386912_1363141549165635",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-03-23-du-fond-du-cur-merci",
@@ -3030,7 +4167,11 @@
    "Ensemble, avec enthousiasme et conviction, nous allons représenter nos électeurs avec fierté et faire vivre nos idées. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1361871652625958"
+  "fb": "104114048386912_1361871652625958",
+  "foyer": [
+   0.436,
+   0.278
+  ]
  },
  {
   "id": "2026-03-22-bravo-a-notre-premier-maire-rn-en-alsace",
@@ -3044,7 +4185,11 @@
    "👏🏻 Bravo à notre premier maire RN en #Alsace !\nBravo, Raphaële, pour ta victoire à #Wittelsheim ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1361575235988933"
+  "fb": "104114048386912_1361575235988933",
+  "foyer": [
+   0.488,
+   0.322
+  ]
  },
  {
   "id": "2026-11-15-un-beau-moment-de-formation-et-d-engagement",
@@ -3062,7 +4207,18 @@
    "🔗 marinelepen.com #MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1577352571077864"
+  "fb": "104114048386912_1577352571077864",
+  "etape": {
+   "lieux": [
+    "Colmar"
+   ],
+   "date": "2026-11-15",
+   "titre": "Formation du RNJ Alsace"
+  },
+  "foyer": [
+   0.46,
+   0.567
+  ]
  },
  {
   "id": "2026-11-15-belle-soiree-au-casino-barriere-de-ribeauville-avec",
@@ -3078,7 +4234,18 @@
    "👏🏻 Toutes mes félicitations à François de Sales, nouvellement élu Mister France Alsace 2026 !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1576936114452843"
+  "fb": "104114048386912_1576936114452843",
+  "etape": {
+   "lieux": [
+    "Ribeauvillé"
+   ],
+   "date": "2026-11-15",
+   "titre": "Élection de Mister France Alsace"
+  },
+  "foyer": [
+   0.134,
+   0.678
+  ]
  },
  {
   "id": "2026-11-14-conseil-municipal-de-mulhouse",
@@ -3096,7 +4263,11 @@
    "Nos commerçants et les Mulhousiens attendent des mesures concrètes pour des parkings accessibles, sécurisés et un centre-ville attractif !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1575733467906441"
+  "fb": "104114048386912_1575733467906441",
+  "foyer": [
+   0.414,
+   0.469
+  ]
  },
  {
   "id": "2026-11-13-il-y-a-11-ans-j-avais-16",
@@ -3114,7 +4285,11 @@
    "🇫🇷 La France se souvient. Nous n’oublierons jamais."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1574597844686670"
+  "fb": "104114048386912_1574597844686670",
+  "foyer": [
+   0.535,
+   0.523
+  ]
  },
  {
   "id": "2026-11-12-ter-grand-est-macronistes-et-lr-main-dans",
@@ -3132,7 +4307,11 @@
    "🇫🇷 Avec le RN, une priorité : défendre le pouvoir d’achat des Français, pas leur faire payer toujours plus !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1573859818093806"
+  "fb": "104114048386912_1573859818093806",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-11-ce-matin-j-etais-present-aux-ceremonies-commemoratives",
@@ -3148,7 +4327,19 @@
    "🇫🇷 108 ans après, n’oublions jamais leur courage et leur sacrifice !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1572593641553757"
+  "fb": "104114048386912_1572593641553757",
+  "etape": {
+   "lieux": [
+    "Brunstatt-Didenheim",
+    "Heimsbrunn"
+   ],
+   "date": "2026-11-11",
+   "titre": "Cérémonies du 11 novembre"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-10-conseil-municipal-de-mulhouse",
@@ -3167,7 +4358,11 @@
    "✨ Nous souhaitons malgré tout une belle réussite à cette nouvelle édition du marché de Noël, à tous ses exposants et aux nombreux visiteurs qui viendront découvrir les traditions et le savoir-faire mulhousiens !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1571559824990472"
+  "fb": "104114048386912_1571559824990472",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-09-violences-faites-aux-femmes-et-aux-enfants-les",
@@ -3183,7 +4378,11 @@
    "🇫🇷 Le Rassemblement National, lui, a voté POUR ces mesures !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1570539508425837"
+  "fb": "104114048386912_1570539508425837",
+  "foyer": [
+   0.689,
+   0.075
+  ]
  },
  {
   "id": "2026-11-08-toute-ma-vie-je-me-suis-fait-une",
@@ -3200,7 +4399,18 @@
    "🇫🇷 N’oublions jamais ceux qui ont fait le choix de l’honneur et de la France !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1569213851891736"
+  "fb": "104114048386912_1569213851891736",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-08",
+   "titre": "Hommage au général de Gaulle, temple Saint-Paul"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-08-conseil-municipal-de-mulhouse",
@@ -3219,7 +4429,11 @@
    "✅ Avec près de 130 entreprises et 1 500 emplois, la Mer Rouge est un véritable atout économique pour Mulhouse. Préservons son activité, améliorons le cadre de vie des riverains et redonnons à ce secteur toute l'attention qu'il mérite !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1569039295242525"
+  "fb": "104114048386912_1569039295242525",
+  "foyer": [
+   0.375,
+   0.449
+  ]
  },
  {
   "id": "2026-11-07-ce-week-end-encore-tous-mobilises-sur-le",
@@ -3235,7 +4449,11 @@
    "#MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1568042632008858"
+  "fb": "104114048386912_1568042632008858",
+  "foyer": [
+   0.193,
+   0.579
+  ]
  },
  {
   "id": "2026-11-07-comme-chaque-annee-les-avis-de-cfe-arrivent",
@@ -3251,7 +4469,11 @@
    "#MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1567913648688423"
+  "fb": "104114048386912_1567913648688423",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-07-conseil-municipal-de-mulhouse-06-11-2026",
@@ -3275,7 +4497,11 @@
    "🇫🇷 Sécurité, pouvoir d'achat, transparence et défense des intérêts des Mulhousiens : nous continuerons à porter votre voix, sans rien lâcher !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1567408652072256"
+  "fb": "104114048386912_1567408652072256",
+  "foyer": [
+   0.688,
+   0.798
+  ]
  },
  {
   "id": "2027-01-01-mulhouse-n-a-malheureusement-pas-ete-epargnee-par",
@@ -3293,7 +4519,11 @@
    "Que 2027 soit enfin l’année du retour à l’ordre, au respect et à la tranquillité pour tous. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1630837392396048"
+  "fb": "104114048386912_1630837392396048",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2027-01-01-a-vous-et-a-vos-proches-je-souhaite",
@@ -3308,7 +4538,11 @@
    "Une année d’espoir et, avec Marine Le Pen, de changement pour la France. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1628928922586895"
+  "fb": "104114048386912_1628928922586895",
+  "foyer": [
+   0.499,
+   0.492
+  ]
  },
  {
   "id": "2026-12-31-mise-a-jour-2027-99",
@@ -3326,7 +4560,11 @@
    "#Mulhouse #Alsace #MarineLePen #2027"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1627952756017845"
+  "fb": "104114048386912_1627952756017845",
+  "foyer": [
+   0.724,
+   0.569
+  ]
  },
  {
   "id": "2026-12-30-2026-nous-a-mis-en-mouvement",
@@ -3340,7 +4578,11 @@
    "2026 nous a mis en mouvement.\n2027 se prépare maintenant. 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1627970036016117"
+  "fb": "104114048386912_1627970036016117",
+  "foyer": [
+   0.281,
+   0.201
+  ]
  },
  {
   "id": "2026-12-29-merci-2026",
@@ -3354,7 +4596,11 @@
    "Merci 2026 ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1627524832727304"
+  "fb": "104114048386912_1627524832727304",
+  "foyer": [
+   0.464,
+   0.349
+  ]
  },
  {
   "id": "2026-12-24-je-vous-souhaite-a-toutes-et-a-tous",
@@ -3372,7 +4618,11 @@
    "Joyeux Noël à tous ! 🎅🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1621839119962542"
+  "fb": "104114048386912_1621839119962542",
+  "foyer": [
+   0.507,
+   0.259
+  ]
  },
  {
   "id": "2026-12-23-ils-veulent-effacer-nos-traditions-nous-les-afficherons",
@@ -3388,7 +4638,11 @@
    "#Marine2027 #MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1621104026702718"
+  "fb": "104114048386912_1621104026702718",
+  "foyer": [
+   0.503,
+   0.456
+  ]
  },
  {
   "id": "2026-12-22-nos-traditions-on-les-aime-on-les-defend",
@@ -3404,7 +4658,11 @@
    "#Marine2027 #MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1619921610154293"
+  "fb": "104114048386912_1619921610154293",
+  "foyer": [
+   0.426,
+   0.584
+  ]
  },
  {
   "id": "2026-12-22-9-mois-de-mandat-3-elus-un-seul",
@@ -3425,7 +4683,11 @@
    "#Mulhouse #m2A #RassemblementNational #BilanMunicipal"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1193030253298825"
+  "fb": "104114048386912_1193030253298825",
+  "foyer": [
+   0.658,
+   0.691
+  ]
  },
  {
   "id": "2026-12-21-retour-en-images-sur-la-visite-de-marine",
@@ -3442,7 +4704,11 @@
    "#Marine2027 #MarinePrésidente 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1618593463620441"
+  "fb": "104114048386912_1618593463620441",
+  "foyer": [
+   0.411,
+   0.678
+  ]
  },
  {
   "id": "2026-12-21-a-quelques-jours-de-noel-collage-pour-defendre",
@@ -3458,7 +4724,11 @@
    "#Marine2027 #MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1618092937003827"
+  "fb": "104114048386912_1618092937003827",
+  "foyer": [
+   0.64,
+   0.295
+  ]
  },
  {
   "id": "2026-12-20-retour-sur-une-magnifique-soiree-aux-cotes-de",
@@ -3477,7 +4747,11 @@
    "#Marine2027 #MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1616940967119024"
+  "fb": "104114048386912_1616940967119024",
+  "foyer": [
+   0.547,
+   0.455
+  ]
  },
  {
   "id": "2026-12-19-mais-quelle-belle-soiree-avec-marine-a-colmar",
@@ -3494,7 +4768,18 @@
    "Quelques souvenirs en images de cette magnifique soirée. 🎄"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1615858730560581"
+  "fb": "104114048386912_1615858730560581",
+  "etape": {
+   "lieux": [
+    "Colmar"
+   ],
+   "date": "2026-12-18",
+   "titre": "Soirée de Noël avec Marine Le Pen"
+  },
+  "foyer": [
+   0.568,
+   0.34
+  ]
  },
  {
   "id": "2026-12-19-marine-rendra-l-alsace-aux-alsaciens",
@@ -3509,7 +4794,11 @@
    "À Colmar, pour ce Noël 2026, un message clair pour notre région. ✨"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1615431383936649"
+  "fb": "104114048386912_1615431383936649",
+  "foyer": [
+   0.487,
+   0.504
+  ]
  },
  {
   "id": "2026-12-17-les-mulhousiens-n-ont-pas-a-payer-deux",
@@ -3526,7 +4815,11 @@
    "Conseil municipal de #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1614001240746330"
+  "fb": "104114048386912_1614001240746330",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-12-16-stationnement-trop-cher-parkings-degrades-frequentation-en-baisse",
@@ -3544,7 +4837,11 @@
    "Conseil municipal de #Mulhouse"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1612451290901325"
+  "fb": "104114048386912_1612451290901325",
+  "foyer": [
+   0.576,
+   0.201
+  ]
  },
  {
   "id": "2026-12-13-un-dimanche-de-decembre-sur-la-ligne-strasbourgbale",
@@ -3562,7 +4859,11 @@
    "Avec Laurent Jacobelli et le Rassemblement National, faisons le choix d’une gestion rigoureuse, efficace et de proximité ! 🇫🇷"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1609606177852503"
+  "fb": "104114048386912_1609606177852503",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-12-12-comme-chaque-annee-heureux-de-retrouver-le-groupe",
@@ -3577,7 +4878,11 @@
    "Un beau moment de convivialité et de partage autour des traditions portugaises."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1608275114652276"
+  "fb": "104114048386912_1608275114652276",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-12-11-retour-sur-le-conseil-municipal-de-mulhouse-du",
@@ -3594,7 +4899,11 @@
    "🏫 Pour la rénovation et l’extension de l’école maternelle Charles Perrault et le soutien aux projets éducatifs de nos écoles.\n🏅 Pour le développement du handisport et le soutien à nos clubs sportifs et à leurs équipements.\n🩺 Pour les associations qui agissent pour la santé des Mulhousiens.\n🎭 Pour le carnaval de Mulhouse et la transmission de nos traditions.\n❌ Contre la convention pluriannuelle avec la HEAR. Nous condamnons les actions visant nos forces de l’ordre."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1606133421533112"
+  "fb": "104114048386912_1606133421533112",
+  "foyer": [
+   0.687,
+   0.798
+  ]
  },
  {
   "id": "2026-12-08-frais-caches-decouverts-subis-tarifs-en-hausse-pour",
@@ -3610,7 +4919,11 @@
    "marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1603510685128719"
+  "fb": "104114048386912_1603510685128719",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-12-08-entre-2012-et-2024-les-frais-de-tenue",
@@ -3643,7 +4956,11 @@
    "✅ J’ai également soutenu le financement des structures d’accueil des jeunes enfants et le Musée de l’Automobile de Mulhouse. Enfin, j’ai défendu les moyens de nos communes pour préserver les services de proximité et le pouvoir d’achat des habitants."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1602412345238553"
+  "fb": "104114048386912_1602412345238553",
+  "foyer": [
+   0.713,
+   0.199
+  ]
  },
  {
   "id": "2026-12-06-bonne-saint-nicolas-a-toutes-et-a-tous",
@@ -3658,7 +4975,11 @@
    "En ce 6 décembre, nous célébrons saint Nicolas, protecteur des enfants. En Alsace, cette fête chrétienne se transmet de génération en génération. Autour d’un mannala et d’un chocolat chaud, faisons vivre en famille cette tradition qui nous est chère ! 🎄"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1600588205420967"
+  "fb": "104114048386912_1600588205420967",
+  "foyer": [
+   0.391,
+   0.336
+  ]
  },
  {
   "id": "2026-12-04-tout-mon-soutien-a-pierre-alain-muller-president",
@@ -3673,7 +4994,11 @@
    "Huit semaines de blocage à la Fonderie, des affiches militantes dans le hall et maintenant une attaque personnelle contre le président de l’université. On reconnaît bien là les méthodes de l’extrême gauche façon LFI."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1598509125628875"
+  "fb": "104114048386912_1598509125628875",
+  "foyer": [
+   0.537,
+   0.55
+  ]
  },
  {
   "id": "2026-12-04-belle-sainte-barbe-a-tous-nos-sapeurs-pompiers",
@@ -3689,7 +5014,11 @@
    "👉🏻 Retrouvez la lettre de Marine Le Pen aux sapeurs-pompiers."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1598469618966159"
+  "fb": "104114048386912_1598469618966159",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-12-04-une-belle-soiree-de-cohesion-pour-la-saint",
@@ -3704,7 +5033,11 @@
    "En Alsace, la Saint-Nicolas est une fête qui se transmet de génération en génération. Ce soir, nous avons partagé le traditionnel manala, avant de prendre le micro pour un karaoké ! 🥨🎤"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1598439975635790"
+  "fb": "104114048386912_1598439975635790",
+  "foyer": [
+   0.346,
+   0.47
+  ]
  },
  {
   "id": "2026-12-03-brunstatt-didenheim-un-remplacant-seulement-en-fevrier-alors",
@@ -3721,7 +5054,11 @@
    "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/mulhouse/dans-cette-ecole-haut-rhinoise-des-eleves-de-primaire-n-ont-plus-de-maitresse-depuis-mi-novembre-mon-fils-passe-ses-journees-a-dessiner-il-n-apprend-plus-rien-3459662.html"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1597346609078460"
+  "fb": "104114048386912_1597346609078460",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-12-02-la-campagne-presidentielle-approche-rejoignez-nous-sur-le",
@@ -3738,7 +5075,11 @@
    "➡️ https://adhesions.rassemblementnational.fr"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1596255229187598"
+  "fb": "104114048386912_1596255229187598",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-12-02-a-mulhouse-la-creche-de-noel-a-toute",
@@ -3752,7 +5093,11 @@
    "🎄 À #Mulhouse, la crèche de Noël a toute sa place au pied du sapin. Soyons fiers de nos racines chrétiennes et transmettons à nos enfants les traditions qui font l’âme de l’Alsace !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1596249422521512"
+  "fb": "104114048386912_1596249422521512",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-30-4-30-pour-une-heure-de-stationnement-au",
@@ -3768,7 +5113,11 @@
    "Au conseil municipal, notre groupe avait proposé une mesure pour faciliter le stationnement. La majorité l’a refusée. Nous demandons à la Ville de revoir sa politique de stationnement pour que chacun puisse se garer en centre-ville à un prix raisonnable."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1593174149495706"
+  "fb": "104114048386912_1593174149495706",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-29-faire-de-la-politique-sans-aimer-les-gens",
@@ -3785,7 +5134,11 @@
    "#Marine2027 #MarinePrésidente"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1593193682827086"
+  "fb": "104114048386912_1593193682827086",
+  "foyer": [
+   0.388,
+   0.432
+  ]
  },
  {
   "id": "2026-11-29-a-mulhouse-le-blocage-de-la-fonderie-prive",
@@ -3815,7 +5168,18 @@
    "Merci à l’Amicale du personnel pour son accueil chaleureux autour d’un vin chaud, d’un café ou d’un chocolat chaud. Quel plaisir de faire vivre ensemble nos traditions alsaciennes ! 🎅🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1592021106277677"
+  "fb": "104114048386912_1592021106277677",
+  "etape": {
+   "lieux": [
+    "Zillisheim"
+   ],
+   "date": "2026-11-28",
+   "titre": "Illumination du sapin de Noël"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-28-en-cette-periode-de-fetes-faisons-vivre-nos",
@@ -3835,7 +5199,11 @@
    "Bon week-end à toutes et à tous ! 🎅🏻"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1591707382975716"
+  "fb": "104114048386912_1591707382975716",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-11-28-en-tant-qu-alsacien-profondement-attache-a-nos",
@@ -3865,7 +5233,11 @@
    "J’étais à Haguenau. Des milliers d’Alsaciens sont venus rencontrer Jordan Bardella et la dédicace s’est très bien passée. De cet accueil, pas un mot dans votre publication.\nComme Mediapart, les DNA préfèrent feuilletonner une affaire. Un titre choc, un point d’interrogation, et le soupçon fait la une.\nÀ lire votre titre, on croirait que LFI tient la plume"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1590869803059474"
+  "fb": "104114048386912_1590869803059474",
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-27-retour-en-images-sur-notre-diner-a-mulhouse",
@@ -3881,7 +5253,18 @@
    "Merci à Virginie pour sa disponibilité et à vous tous pour ces échanges autour de la table. On se retrouve très vite sur le terrain ! 🚀"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1590525436427244"
+  "fb": "104114048386912_1590525436427244",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-26",
+   "titre": "Dîner avec Virginie Joron"
+  },
+  "foyer": [
+   0.347,
+   0.59
+  ]
  },
  {
   "id": "2026-11-26-un-accueil-immense-hier-soir-a-haguenau-en",
@@ -3896,7 +5279,18 @@
    "Rendre du pouvoir d’achat aux Français, rétablir l’ordre et redonner la parole au peuple : voilà le cap que nous défendons ensemble !"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1589309359882185"
+  "fb": "104114048386912_1589309359882185",
+  "etape": {
+   "lieux": [
+    "Haguenau"
+   ],
+   "date": "2026-11-25",
+   "titre": "Dédicace de Jordan Bardella"
+  },
+  "foyer": [
+   0.408,
+   0.432
+  ]
  },
  {
   "id": "2026-11-24-quel-plaisir-de-retrouver-marine-le-pen-a",
@@ -3912,7 +5306,11 @@
    "👉🏻 Réservez votre place dès maintenant\nhttps://inscription.marinelepen.com/colmar-marinelepen"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1587326033413851"
+  "fb": "104114048386912_1587326033413851",
+  "foyer": [
+   0.389,
+   0.141
+  ]
  },
  {
   "id": "2026-11-24-pour-moi-marine-le-pen-incarne-l-espoir",
@@ -3928,7 +5326,11 @@
    "👉🏻 marinelepen.com"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1587121850100936"
+  "fb": "104114048386912_1587121850100936",
+  "foyer": [
+   0.5,
+   0.5
+  ]
  },
  {
   "id": "2026-11-22-en-2027-votre-voix-compte",
@@ -3943,7 +5345,11 @@
    "👉🏻 Vérifier mon inscription sur Service Public : https://www.elections.interieur.gouv.fr/mes-demarches/je-minscris-sur-listes-electorales"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1585040796975708"
+  "fb": "104114048386912_1585040796975708",
+  "foyer": [
+   0.637,
+   0.734
+  ]
  },
  {
   "id": "2026-11-22-ce-matin-j-ai-participe-a-la-ceremonie",
@@ -3959,7 +5365,18 @@
    "Un devoir de mémoire essentiel à transmettre aux jeunes générations."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1584742140338907"
+  "fb": "104114048386912_1584742140338907",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-22",
+   "titre": "82e anniversaire de la Libération de Mulhouse"
+  },
+  "foyer": [
+   0.5,
+   0.36
+  ]
  },
  {
   "id": "2026-11-21-un-plaisir-d-etre-au-marche-de-mulhouse",
@@ -3976,7 +5393,18 @@
    "#Mulhouse #Marine2027"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1583468913799563"
+  "fb": "104114048386912_1583468913799563",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-21",
+   "titre": "Au marché de Mulhouse"
+  },
+  "foyer": [
+   0.515,
+   0.373
+  ]
  },
  {
   "id": "2026-11-20-quel-plaisir-de-retrouver-ce-soir-les-chalets",
@@ -3992,7 +5420,18 @@
    "Belles balades en famille ou entre amis, au fil des chalets et des boutiques du centre-ville ! 🎁"
   ],
   "source": "facebook",
-  "fb": "104114048386912_1582878087191979"
+  "fb": "104114048386912_1582878087191979",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-20",
+   "titre": "Ouverture du marché de Noël"
+  },
+  "foyer": [
+   0.631,
+   0.485
+  ]
  },
  {
   "id": "2026-11-19-rendez-vous-a-haguenau-mercredi-25-novembre-a",
@@ -4023,27 +5462,18 @@
    "🇫🇷 Reconquérir notre souveraineté industrielle, c’est donner à nos entreprises les moyens de produire en France, de former aux métiers de l’industrie et de créer des emplois durables chez nous."
   ],
   "source": "facebook",
-  "fb": "104114048386912_1579686907511097"
- },
- {
-  "id": "conseil-6-novembre-2026",
-  "titre": "Conseil municipal du 6 novembre : nous avons défendu les Mulhousiens",
-  "tri": "2026-11-06",
-  "date": "6 novembre 2026",
-  "theme": "Mulhouse",
-  "lien": null,
-  "photo": null,
-  "texte": [
-   "Avec Christelle Ritz et Céline Réant, nous avons défendu les intérêts des Mulhousiens lors du conseil municipal du 6 novembre 2026.",
-   "Nous avons dénoncé les violences et dégradations dans notre ville et réaffirmé notre soutien aux commerçants et aux forces de l’ordre.",
-   "Nous avons soutenu plusieurs mesures en faveur des habitants, notamment la lutte contre les violences intrafamiliales, la protection des arbres et les animations du marché de Noël.",
-   "Nous avons également défendu des solutions concrètes pour le stationnement et l’attractivité du centre-ville, demandé une véritable concertation sur les tours Plein Ciel et le marché de Noël, et interpellé la municipalité sur l’avenir de l’ancienne prison et les difficultés de la zone Mer Rouge.",
-   "Enfin, nous avons dénoncé les méthodes de la majorité municipale, qui a permis à l’extrême gauche de réécrire son vœu après les débats.",
-   "Lutter contre le racisme : OUI. Stigmatiser nos policiers municipaux : NON !",
-   "Face à ces méthodes inacceptables, notre groupe a quitté la séance.",
-   "Sécurité, pouvoir d’achat, transparence et soutien à nos forces de l’ordre : avec vos élus du Rassemblement National, nous continuerons à défendre les Mulhousiens, sans rien lâcher !"
-  ],
-  "source": "site"
+  "fb": "104114048386912_1579686907511097",
+  "etape": {
+   "lieux": [
+    "Mulhouse"
+   ],
+   "date": "2026-11-17",
+   "titre": "Inauguration du salon Euro Industries"
+  },
+  "foyer": [
+   0.803,
+   0.11
+  ]
  },
  {
   "id": "subvention-hear",
@@ -4057,65 +5487,6 @@
    "Vous demandez une nouvelle subvention pour la HEAR, mais après l’affaire de la représentation mettant en scène la destruction d’une voiture de police, aucune remise en question sérieuse n’a été engagée.",
    "L’argent public ne peut pas financer des établissements qui banalisent des messages hostiles aux forces de l’ordre sans exiger responsabilité et respect des valeurs de la République.",
    "Intervention au conseil municipal de Mulhouse."
-  ],
-  "source": "site"
- },
- {
-  "id": "conseil-agglo-22-juin-2026",
-  "titre": "Retour sur le conseil d’agglo du 22 juin",
-  "tri": "2026-06-22",
-  "date": "22 juin 2026",
-  "theme": "m2A",
-  "lien": null,
-  "photo": null,
-  "texte": [
-   "Retour sur le Conseil d’agglo du 22 juin 2026 : agir pour vous défendre."
-  ],
-  "source": "site"
- },
- {
-  "id": "centres-de-soins",
-  "titre": "Ne sacrifions pas les centres de soins non programmés",
-  "tri": "2026-06-21",
-  "date": "21 juin 2026",
-  "theme": "Santé",
-  "lien": null,
-  "photo": null,
-  "texte": [
-   "Ne sacrifions pas les centres de soins non programmés de Mulhouse et du Sud-Alsace !",
-   "Essentiels pour désengorger les urgences, ils accueillent chaque année des milliers de patients et répondent à un besoin croissant d’accès aux soins.",
-   "Tant que la médecine de ville ne peut absorber toute la demande, leur maintien est indispensable. L’État et l’ARS doivent garantir un financement pérenne de ces structures, véritables maillons entre la médecine de proximité et l’hôpital.",
-   "Le Rassemblement National fera de l’accès aux soins une priorité et défendra les structures utiles aux habitants.",
-   "Source : DNA L’Alsace, 21/06/26."
-  ],
-  "source": "site"
- },
- {
-  "id": "sante-mulhouse",
-  "titre": "Santé à Mulhouse : Madame Million, quel camp choisissez-vous ?",
-  "tri": "2026-05-28",
-  "date": "28 mai 2026",
-  "theme": "Santé",
-  "lien": "https://www.facebook.com/reel/757903960678066",
-  "photo": null,
-  "texte": [
-   "Vous demandez les délégations Santé et Handicap, mais votre soutien à Macron et Attal cautionne un bilan contesté : urgences saturées, soignants épuisés, hôpital sous tension.",
-   "Priorisez les Mulhousiens plutôt que les consignes nationales !",
-   "Intervention au conseil municipal de Mulhouse."
-  ],
-  "source": "site"
- },
- {
-  "id": "activite-physique-jeunes",
-  "titre": "Encourager l’activité physique chez les jeunes",
-  "tri": "2026-04-01",
-  "date": "2026",
-  "theme": "Mulhouse",
-  "lien": "https://www.facebook.com/reel/1293024026105090",
-  "photo": null,
-  "texte": [
-   "Au dernier conseil municipal, je suis intervenu sur un projet pour encourager l’activité physique chez les jeunes à Mulhouse. Un enjeu important de santé, avec l’idée de mieux suivre la condition physique des enfants et d’adapter les actions dans le temps.",
-   "Nous soutenons cette démarche et j’ai également demandé qu’un bilan précis soit présenté, afin d’évaluer concrètement les résultats pour les jeunes mulhousiens."
   ],
   "source": "site"
  },

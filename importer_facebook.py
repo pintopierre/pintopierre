@@ -7,6 +7,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from deplacements import reperer
+
 R = Path(__file__).parent
 API = "https://graph.facebook.com/v27.0/me/posts"
 CHAMPS = "id,message,created_time,full_picture,permalink_url,status_type,parent_id"
@@ -54,19 +56,35 @@ def adresse(t, jour):
     return jour + "-" + "-".join(re.findall(r"[a-z0-9]+", t)[:8])
 
 
+def cadrage(im):
+    """Point à garder au centre de la vignette : le milieu des visages s'il y en a, sinon le tiers haut."""
+    try:
+        import cv2
+        import numpy as np
+        g = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY)
+        m = min(im.size) // 14
+        v = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml").detectMultiScale(g, 1.1, 7, minSize=(m, m))
+        if len(v):
+            return [round(float(np.mean([x + w / 2 for x, y, w, h in v])) / im.width, 3), round(float(np.mean([y + h / 2 for x, y, w, h in v])) / im.height, 3)]
+    except (ImportError, AttributeError) as err:
+        print("Cadrage simple :", type(err).__name__)
+    return [0.5, 0.36 if im.height > im.width else 0.5]
+
+
 def photo(post, nom):
     # Seules les photos et vidéos publiées par la Page sont reprises, pas les images de liens externes.
     if not post.get("full_picture") or post.get("status_type") not in ("added_photos", "added_video"):
-        return None
+        return None, None
     from PIL import Image
     try:
         im = Image.open(io.BytesIO(appeler(post["full_picture"]))).convert("RGB")
     except (OSError, ValueError) as err:
         print("Photo ignorée :", type(err).__name__)
-        return None
+        return None, None
     im.thumbnail((1400, 1400))
+    foyer = cadrage(im)
     im.save(R / "data/photos" / f"{nom}.jpg", quality=85)
-    return f"{nom}.jpg"
+    return f"{nom}.jpg", foyer
 
 
 def convertir(post, pris):
@@ -78,9 +96,10 @@ def convertir(post, pris):
     while nom in pris:
         nom, n = f"{base}-{n}", n + 1
     pris.add(nom)
+    fichier, foyer = photo(post, nom)
     return {"id": nom, "titre": t, "tri": d.strftime("%Y-%m-%dT%H:%M"),
             "date": f"{'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}",
-            "theme": theme(t, texte), "lien": post.get("permalink_url"), "photo": photo(post, nom),
+            "theme": theme(t, texte), "lien": post.get("permalink_url"), "photo": fichier, "foyer": foyer, "etape": reperer(texte, t, d.strftime("%Y-%m-%d")),
             "texte": [p.strip() for p in re.split(r"\n\s*\n", texte) if p.strip()],
             "source": "facebook", "fb": post["id"]}
 
