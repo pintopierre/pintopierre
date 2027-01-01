@@ -35,20 +35,32 @@ def court(t, n):
 def resume(a, n=170):
     """Description : la suite du texte, sans répéter le titre."""
     brut = re.sub(r"(?:\s*(?:#\w+|[^\w\s#.!?»)%€]+))+\s*$", "", " ".join(a["texte"]))  # mots-dièse de fin
-    t, ti = propre(brut), a["titre"].rstrip("…").strip()
+    t, ti = propre(brut), a["titre"].replace("\u00a0", " ").rstrip("…").strip()
     if not a["titre"].endswith("…") and t.startswith(ti):
         t = t[len(ti):].lstrip(" .!?:–-»")
     return court(t, n)
+
+
+def titre_entier(a, n=125):
+    """Rétablit la fin d'un titre coupé par « … » quand la première phrase reste assez courte."""
+    if not a["titre"].endswith("…") or not a["texte"]:
+        return a["titre"]
+    t = propre(a["texte"][0])
+    if not t.startswith(a["titre"].rstrip("…").strip()):
+        return a["titre"]
+    phrase = re.split(r"(?<=[.!?…])\s", t[len(a["titre"]) - 1:], maxsplit=1)[0]
+    t = (t[:len(a["titre"]) - 1] + phrase).strip()
+    return t.rstrip(".") if len(t) <= n else a["titre"]
 
 
 def date_txt(j):
     return f"{'1er' if j[8:] == '01' else int(j[8:])} {MOIS[int(j[5:7]) - 1]} {j[:4]}"
 
 
-def page(titre, desc, corps, base, actif="", image=""):
+def page(titre, desc, corps, base, actif="", image="", classe=""):
     robots = "" if CONF["indexer"] else '<meta name="robots" content="noindex">\n'
     og = f'<meta property="og:image" content="{CONF["domaine"]}/{e(image or "static/portrait.jpg")}">'
-    liens = [("actualites/", "Actualités"), ("sur-le-terrain/", "Sur le terrain"), ("#parcours", "Parcours"), ("#contact", "Contact")]
+    liens = [("actualites/", "Actualités"), ("sur-le-terrain/", "Sur le terrain"), ("presidentielle/", "Présidentielle 2027"), ("#parcours", "Parcours"), ("#contact", "Contact")]
     accueil = base or "./"
     nav = "".join(f'<a href="{(accueil if h[0] == "#" else base) + h}"{" aria-current=page" if h == actif else ""}>{t}</a>' for h, t in liens)
     return f"""<!DOCTYPE html>
@@ -62,17 +74,17 @@ def page(titre, desc, corps, base, actif="", image=""):
 {robots}<link rel="icon" href="{base}static/logo.png">
 <link rel="stylesheet" href="{base}static/style.css">
 <script src="{base}static/site.js"></script>
-</head><body><a class="saut" href="#contenu">Aller au contenu</a>
+</head><body class="{classe}"><a class="saut" href="#contenu">Aller au contenu</a>
 <header><div class="in"><a class="logo" href="{accueil}"><img src="{base}static/logo.png" width="133" height="54" alt="Pierre Pinto, accueil"></a><button id="menu" type="button" aria-expanded="false">Menu</button><nav aria-label="Menu principal">{nav}</nav></div></header>
 {corps}
-<footer><div class="in"><span>Pierre Pinto, Mulhouse</span><a href="{base}mentions-legales/">Mentions légales</a></div></footer>
+<footer><div class="in"><span>Pierre Pinto, Mulhouse</span><a href="{base}mentions-legales/">Mentions légales et crédits photos</a></div></footer>
 </body></html>
 """
 
 
 def carte_article(a, base, une=False):
     if a.get("photo"):
-        vue = f'<div class="vue"><img src="{base}vignettes/{e(a["photo"])}" width="800" height="500" alt=""{"" if une else " loading=lazy"}></div>'
+        vue = f'<div class="vue"><img src="{base}vignettes/{e(a["photo"])}" width="960" height="720" alt=""{"" if une else " loading=lazy"}></div>'
     else:
         vue = f'<div class="vue sans"><span>{e(a["theme"])}</span></div>'
     return (f'<article class="art-c{" une" if une else ""}" data-theme="{e(a["theme"])}">{vue}<div class="corps"><div class="meta"><b>{e(a["theme"])}</b><span>{e(a["date"] or "")}</span></div>'
@@ -138,14 +150,14 @@ def ecrire(chemin, texte):
 
 
 def vignette(a):
-    """Recadre la photo en 16/10 autour de son point important."""
+    """Recadre la photo en 4/3 autour de son point important."""
     im = Image.open(R / "data/photos" / a["photo"])
     fx, fy = a.get("foyer") or [.5, .36]
     w, h = im.size
-    lw, lh = (w, w / 1.6) if w / h < 1.6 else (h * 1.6, h)
+    lw, lh = (w, w / 1.3333) if w / h < 1.3333 else (h * 1.3333, h)
     x, y = min(max(fx * w - lw / 2, 0), w - lw), min(max(fy * h - lh * .45, 0), h - lh)
     (OUT / "vignettes").mkdir(exist_ok=True)
-    im.crop((int(x), int(y), int(x + lw), int(y + lh))).resize((800, 500), Image.LANCZOS).save(OUT / "vignettes" / a["photo"], quality=80, progressive=True)
+    im.crop((int(x), int(y), int(x + lw), int(y + lh))).resize((960, 720), Image.LANCZOS).save(OUT / "vignettes" / a["photo"], quality=80, progressive=True)
 
 
 def lier(p):
@@ -153,8 +165,22 @@ def lier(p):
     return p.replace("\n", "<br>")
 
 
+def campagne(base, page_dediee=False):
+    """Module présidentielle : compte à rebours et liens vers les deux sites officiels."""
+    def liens(titre, site, l):
+        return f'<div><h3><a href="{site}">{titre}</a></h3><ul>' + "".join(f'<li><a href="{u}"><span><b>{t}</b>{d}</span>{FLECHE}</a></li>' for t, d, u in l) + "</ul></div>"
+    mlp, rn, adh = "https://marinelepen.com", "https://rassemblementnational.fr", "https://adhesions.rassemblementnational.fr"
+    suite = "" if page_dediee else f'<a class="btn" href="{base}presidentielle/">La campagne dans la 5e circonscription</a>'
+    return (f'<div class="camp"><div class="jj"><h2>{"Avec Marine Le Pen" if page_dediee else "Présidentielle 2027 avec Marine Le Pen"}</h2><p class="rebours" hidden><b></b> <span></span></p>'
+            f'<p>Premier tour le dimanche 11 avril, second tour le dimanche 25 avril.</p>{suite}</div>'
+            + liens("marinelepen.com", mlp, [("Rejoindre la campagne", "Devenir volontaire", mlp + "/aider"), ("Ses déplacements", "Réunions publiques et rendez-vous", mlp + "/deplacements"), ("Ses actualités", "Communiqués et prises de position", mlp + "/actualites"), ("Faire un don", "Sur le site de la candidate", mlp + "/don")])
+            + liens("rassemblementnational.fr", rn, [("Adhérer", "Rejoindre le Rassemblement National", adh + "/"), ("Signer une pétition", "Toutes les pétitions en cours", rn + "/petitions"), ("Communiqués", "Les positions du mouvement", rn + "/communiques"), ("Vidéos", "Discours et interventions", rn + "/videos")]) + "</div>")
+
+
 def main():
     arts = json.loads((R / "data/articles.json").read_text("utf-8"))
+    for a in arts:
+        a["titre"] = re.sub(r" (?=[?!:;»])", "\u00a0", titre_entier(a))
     arts.sort(key=lambda a: a["tri"], reverse=True)
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(R / "static", OUT / "static")
@@ -171,10 +197,10 @@ def main():
     svg, nb = dessin_circo(ici, "")
     phrase = f"{len(ici)} déplacements dans {len([n for n in CIRCO if nb[n]])} communes de la 5e circonscription du Haut-Rhin, depuis mars 2026."
     acc = (R / "gabarits/accueil.html").read_text("utf-8")
-    for cle, val in {"LISTE": "".join(carte_article(a, "", i == 0) for i, a in enumerate(arts[:7])), "RESUME": phrase, "CARTE": svg,
+    for cle, val in {"LISTE": "".join(carte_article(a, "", i == 0) for i, a in enumerate(arts[:5])), "RESUME": phrase, "CARTE": svg, "CAMPAGNE": campagne(""),
                      "ETAPES": "".join(carte_etape(a, "") for a in ici[:5])}.items():
         acc = acc.replace("{{" + cle + "}}", val)
-    ecrire("index.html", page("Pierre Pinto, conseiller municipal de Mulhouse", "Site de Pierre Pinto, conseiller municipal de Mulhouse et conseiller d’agglomération m2A.", acc, ""))
+    ecrire("index.html", page("Pierre Pinto, conseiller municipal de Mulhouse", "Site de Pierre Pinto, conseiller municipal de Mulhouse et conseiller d’agglomération m2A.", acc, "", classe="accueil"))
 
     # Page de la carte
     svg, nb = dessin_circo(ici, "../")
@@ -191,8 +217,18 @@ def main():
     themes = ["Tout"] + [t for t, _ in Counter(a["theme"] for a in arts).most_common()]
     boutons = "".join(f'<button type="button" class="puce" data-t="{e(t)}" aria-pressed="{str(t == "Tout").lower()}">{e(t)}</button>' for t in themes)
     ecrire("actualites/index.html", page("Actualités | Pierre Pinto", "Toutes les actualités de Pierre Pinto.",
-           f'<main class="bande" id="contenu"><div class="in"><div class="tete"><h1 style="font-size:clamp(36px,5.4vw,60px)">Actualités</h1></div><div class="filtres" id="themes" role="group" aria-label="Filtrer les actualités">{boutons}<input id="cherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les actualités"></div>'
-           f'<div class="grille" id="toutes">{"".join(carte_article(a, "../") for a in arts)}</div><p class="rien" id="rien" hidden>Aucune actualité ne correspond à cette recherche.</p><div class="centre"><button type="button" class="btn vide" id="plus" hidden style="background:none;border:0;font:600 17px Figtree,sans-serif;cursor:pointer">Afficher plus</button></div></div></main>', "../", "actualites/"))
+           f'<main id="contenu"><div class="bandeau" style="background-image:url(../static/paysages/habsheim.jpg)"><div class="in"><h1>Actualités</h1></div></div><div class="bande haut"><div class="in"><div class="filtres" id="themes" role="group" aria-label="Filtrer les actualités">{boutons}<input id="cherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les actualités"></div>'
+           f'<div id="national" hidden>{campagne("../")}</div><div class="grille" id="toutes">{"".join(carte_article(a, "../") for a in arts)}</div><p class="rien" id="rien" hidden>Aucune actualité ne correspond à cette recherche.</p><div class="centre"><button type="button" class="btn vide" id="plus" hidden style="background:none;border:0;font:600 17px Figtree,sans-serif;cursor:pointer">Afficher plus</button></div></div></div></main>', "../", "actualites/"))
+
+    # Présidentielle
+    suivi = [a for a in arts if re.search(r"Marine|présidentielle", " ".join([a["titre"]] + a["texte"]))][:6]
+    ecrire("presidentielle/index.html", page("Présidentielle 2027 | Pierre Pinto", "La campagne présidentielle de Marine Le Pen dans la 5e circonscription du Haut-Rhin, avec Pierre Pinto.",
+           f'<main id="contenu"><div class="bandeau" style="background-image:url(../static/paysages/mulhouse.jpg)"><div class="in"><h1>Présidentielle 2027</h1></div></div>'
+           f'<section class="bande marine"><div class="in">{campagne("../", True)}</div></section>'
+           f'<section class="bande"><div class="in"><div class="ancre"><img src="../static/portrait.jpg" width="1000" height="1000" alt="Portrait de Pierre Pinto"><div><h2>La campagne dans la 5e circonscription</h2><p>Responsable RN de la 5e circonscription du Haut-Rhin, j’ai porté nos couleurs aux législatives de 2022 puis de 2024, avec une qualification au second tour et près de 33 % des suffrages.</p><p>Tractages, marchés, collages, réunions : vous voulez donner un coup de main près de chez vous ? Écrivez-moi.</p><div class="act"><a class="btn" href="mailto:pintopierre.contact@gmail.com?subject=Je%20veux%20aider%20dans%20la%205e%20circonscription">Militer à mes côtés</a><a class="btn vide" href="../sur-le-terrain/">Voir la carte du terrain</a></div></div></div></div></section>'
+           f'<section class="bande voter"><div class="in"><h2>Préparer son vote</h2><ul><li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/services-en-ligne-et-formulaires/ISE"><b>Vérifier son inscription</b><span>Votre inscription sur les listes électorales et votre bureau de vote, sur service-public.gouv.fr.</span>{FLECHE}</a></li><li><a href="https://www.maprocuration.gouv.fr/"><b>Faire une procuration</b><span>Absent le 11 ou le 25 avril ? La demande commence sur maprocuration.gouv.fr.</span>{FLECHE}</a></li></ul></div></section>'
+           f'<section class="bande"><div class="in"><div class="tete"><h2>Mes actualités de campagne</h2><a class="btn vide" href="../actualites/#national">Toute l’actualité nationale</a></div><div class="grille">{"".join(carte_article(a, "../") for a in suivi)}</div></div></section></main>',
+           "../", "presidentielle/"))
 
     for i, a in enumerate(arts):
         img = f'<img class="photo" src="../../photos/{e(a["photo"])}" alt="">' if a.get("photo") else ""
@@ -207,7 +243,7 @@ def main():
                "../../", "actualites/", f'vignettes/{a["photo"]}' if a.get("photo") else ""))
 
     ecrire("mentions-legales/index.html", page("Mentions légales | Pierre Pinto", "Mentions légales du site de Pierre Pinto.", (R / "gabarits/mentions-legales.html").read_text("utf-8"), "../"))
-    urls = ["", "actualites/", "sur-le-terrain/"] + [f'actualites/{a["id"]}/' for a in arts]
+    urls = ["", "actualites/", "sur-le-terrain/", "presidentielle/"] + [f'actualites/{a["id"]}/' for a in arts]
     ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{CONF['domaine']}/{u}</loc></url>" for u in urls) + "</urlset>")
     ecrire("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {CONF['domaine']}/sitemap.xml\n")
     print(len(arts), "articles,", len(ici), "déplacements dans la circonscription,", len(alsace), "ailleurs en Alsace,", len(loin), "plus loin")

@@ -5,6 +5,19 @@ addEventListener('DOMContentLoaded',()=>{
   menu?.addEventListener('click',()=>{menu.setAttribute('aria-expanded',nav.classList.toggle('ouvert'))});
   nav?.addEventListener('click',()=>{nav.classList.remove('ouvert');menu.setAttribute('aria-expanded',false)});
 
+  // Ouverture : les paysages défilent une fois, puis on choisit sa commune
+  const vues=$$('.paysages img'),choix=$$('.choix button');
+  if(vues.length){
+    let k=0,t;const va=n=>{k=n;vues[n].loading='eager';vues.forEach((v,i)=>v.classList.toggle('actif',i===n));choix.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
+    choix.forEach((b,i)=>b.addEventListener('click',()=>{clearInterval(t);va(i)}));
+    if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(()=>{va((k+1)%vues.length);if(!k)clearInterval(t)},6000);
+  }
+
+  // Jours restants avant chaque tour (heure de Paris)
+  $$('.rebours').forEach(r=>{const[a,m,d]=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Date()).split('-').map(Number),jour=Date.UTC(a,m-1,d);
+    for(const[q,t]of[[Date.UTC(2027,3,11),'premier'],[Date.UTC(2027,3,25),'second']]){const n=(q-jour)/864e5;if(n<0)continue;
+      r.firstChild.textContent=n||'Jour J';r.lastChild.textContent=n?`jour${n>1?'s':''} avant le ${t} tour`:`c’est le ${t} tour`;r.hidden=false;break}});
+
   // Actualités : thème, recherche, affichage progressif
   const grille=$('#toutes');
   if(grille){
@@ -12,10 +25,12 @@ addEventListener('DOMContentLoaded',()=>{
     const textes=cartes.map(c=>net(c.textContent));let th='Tout',n=18;
     const voir=()=>{const q=net($('#cherche').value.trim());let k=0;
       cartes.forEach((c,i)=>{const ok=(th==='Tout'||c.dataset.theme===th)&&textes[i].includes(q);if(ok)k++;c.hidden=!ok||k>n});
-      $('#plus').hidden=k<=n;$('#rien').hidden=k>0};
-    $('#themes').addEventListener('click',e=>{const b=e.target.closest('.puce');if(!b)return;th=b.dataset.t;n=18;$$('#themes .puce').forEach(x=>x.setAttribute('aria-pressed',x===b));voir()});
+      $('#plus').hidden=k<=n;$('#rien').hidden=k>0;$('#national').hidden=th!=='National'};
+    const regle=b=>{th=b.dataset.t;n=18;$$('#themes .puce').forEach(x=>x.setAttribute('aria-pressed',x===b));voir()};
+    $('#themes').addEventListener('click',e=>{const b=e.target.closest('.puce');if(b)regle(b)});
     $('#cherche').addEventListener('input',()=>{n=18;voir()});
     $('#plus').addEventListener('click',()=>{n+=18;voir()});voir();
+    if(location.hash==='#national')regle($('#themes [data-t=National]'));
   }
 
   // Carte : choisir une commune, filtrer la liste, relier les étapes
