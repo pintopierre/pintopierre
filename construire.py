@@ -38,7 +38,8 @@ def meta(a):
 
 
 def carte(a, base):
-    return (f'<a href="{base}actualites/{a["id"]}/" data-theme-article="{e(a["theme"])}">{meta(a)}'
+    img = f'<img src="{base}photos/{e(a["photo"])}" alt="" loading="lazy">' if a.get("photo") else ""
+    return (f'<a href="{base}actualites/{a["id"]}/" data-theme-article="{e(a["theme"])}">{img}{meta(a)}'
             f'<h3>{e(a["titre"])}</h3><p>{e(court(a["texte"][0], 150))}</p></a>')
 
 

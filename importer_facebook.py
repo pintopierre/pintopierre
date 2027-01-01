@@ -16,6 +16,7 @@ THEMES = [
     ("Santé", ["santé", "hôpital", "soignant", "urgences", "médecin"]),
     ("Sécurité", ["sécurité", "police", "policier", "agression", "forces de l'ordre", "forces de l’ordre", "délinquance"]),
     ("Mulhouse", ["mulhouse", "mulhousien"]),
+    ("Alsace", ["alsac", "colmar", "haguenau", "eguisheim", "haut-rhin", "strasbourg", "circo", "zillisheim", "brunstatt"]),
 ]
 
 
@@ -25,9 +26,17 @@ def appeler(url, cle=None):
         return r.read()
 
 
-def theme(t):
-    t = t.lower()
-    return next((n for n, mots in THEMES if any(re.search(r"\b" + re.escape(m), t) for m in mots)), "National")
+def theme(titre, texte):
+    """Thème cité dans le titre, sinon au moins deux fois dans le texte, sinon simple mention d'un lieu."""
+    def nb(mots, t):
+        return sum(len(re.findall(r"\b" + re.escape(m), t.lower())) for m in mots)
+    for n, mots in THEMES:
+        if nb(mots, titre):
+            return n
+    for n, mots in THEMES:
+        if nb(mots, texte) >= 2:
+            return n
+    return next((n for n, mots in THEMES if n in ("Mulhouse", "Alsace") and nb(mots, texte)), "National")
 
 
 def titre(message):
@@ -71,7 +80,7 @@ def convertir(post, pris):
     pris.add(nom)
     return {"id": nom, "titre": t, "tri": d.strftime("%Y-%m-%dT%H:%M"),
             "date": f"{'1er' if d.day == 1 else d.day} {MOIS[d.month - 1]} {d.year}",
-            "theme": theme(texte), "lien": post.get("permalink_url"), "photo": photo(post, nom),
+            "theme": theme(t, texte), "lien": post.get("permalink_url"), "photo": photo(post, nom),
             "texte": [p.strip() for p in re.split(r"\n\s*\n", texte) if p.strip()],
             "source": "facebook", "fb": post["id"]}
 
@@ -87,7 +96,14 @@ def main():
     connus, pris = {a.get("fb") for a in arts}, {a["id"] for a in arts}
     url = API + "?" + urllib.parse.urlencode({"fields": CHAMPS, "limit": 50, "since": conf["importer_depuis"]})
     try:
-        posts = json.loads(appeler(url, cle))["data"]
+        posts = []
+        for _ in range(20):
+            rep = json.loads(appeler(url, cle))
+            posts += rep["data"]
+            suite = rep.get("paging", {}).get("cursors", {}).get("after")
+            if not suite or not rep.get("paging", {}).get("next") or any(p["id"] in connus for p in rep["data"]) and not conf.get("tout_relire"):
+                break
+            url = API + "?" + urllib.parse.urlencode({"fields": CHAMPS, "limit": 50, "since": conf["importer_depuis"], "after": suite})
     except urllib.error.HTTPError as err:
         try:
             detail = json.loads(err.read())["error"]

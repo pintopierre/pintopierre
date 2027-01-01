@@ -38,3 +38,4 @@ nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{line-height:44px;text-decoratio
 footer{background:var(--blue);color:#fff;padding:24px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}footer a{color:#fff}
 .art img{display:block;max-width:100%;height:auto;border-radius:10px;margin:0 0 24px}.plus{margin-top:28px}.art p{overflow-wrap:anywhere}
 .titre{font-size:clamp(32px,6vw,46px)}
+#list img{display:block;width:100%;aspect-ratio:1;height:auto;object-fit:cover;object-position:50% 35%;border-radius:8px;margin-bottom:14px}

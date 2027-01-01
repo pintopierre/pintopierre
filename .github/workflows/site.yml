@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.essai.outputs.page_url || steps.reessai.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,7 +41,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
-      - id: deploy
+      - run: sleep 15
+      - id: essai
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.essai.outcome == 'failure'
+        run: sleep 30
+      - id: reessai
+        if: steps.essai.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Signaler un problème Facebook
         if: steps.facebook.outcome == 'failure'
