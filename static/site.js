@@ -29,7 +29,7 @@ addEventListener('DOMContentLoaded',()=>{
     $('#themes').addEventListener('click',e=>{const b=e.target.closest('.puce');if(b)regle(b)});
     $('#cherche').addEventListener('input',()=>{n=18;voir()});
     $('#plus').addEventListener('click',()=>{n+=18;voir()});voir();
-    if(location.hash==='#national')regle($('#themes [data-t=National]'));
+    const d=$$('#themes .puce').find(b=>'#'+net(b.dataset.t)===location.hash);if(d)regle(d);
   }
 
   // Carte : choisir une commune, filtrer la liste, relier les étapes
