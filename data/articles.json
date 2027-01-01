@@ -4708,7 +4708,14 @@
   "foyer": [
    0.411,
    0.678
-  ]
+  ],
+  "etape": {
+   "lieux": [
+    "Eguisheim"
+   ],
+   "date": "2026-12-18",
+   "titre": "Marché de Noël avec Marine Le Pen"
+  }
  },
  {
   "id": "2026-12-21-a-quelques-jours-de-noel-collage-pour-defendre",
@@ -5500,7 +5507,7 @@
   "photo": null,
   "texte": [
    "Notre contre-budget prévoyait : –50 Mds € de dépenses publiques, –25 Mds € d’impôts pour les familles, –20 Mds € pour les entreprises françaises.",
-   "Victoires obtenues : indexation de l’impôt sur le revenu, baisse d’IS pour les PME, lutte contre la fraude des multinationales, fin de l’accord franco-algérien de 1968.",
+   "Victoires obtenues : indexation de l’impôt sur le revenu, baisse d’IS pour les PME, lutte contre la fraude des multinationales, adoption de notre résolution demandant la fin de l’accord franco-algérien de 1968.",
    "Mesures nocives bloquées : hausse d’impôts, taxes sur les holdings, rétablissement de la CVAE, taxe Gaza, suppression du crédit d’impôt recherche…",
    "Le RN reste le porte-voix de la France du travail et des contribuables face au budget Lecornu-Faure."
   ],
