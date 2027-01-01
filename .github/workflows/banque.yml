@@ -1,0 +1,20 @@
+name: Banque de photos
+on:
+  push:
+    branches: [banque]
+permissions:
+  contents: write
+jobs:
+  banque:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 banque_facebook.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view banque >/dev/null 2>&1 || gh release create banque --prerelease --target main --title "Banque (temporaire)" --notes "Transfert temporaire de photos déjà publiques."
+          gh release upload banque banque.tar --clobber
