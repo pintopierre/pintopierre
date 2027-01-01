@@ -1,5 +1,5 @@
 {
- "indexer": false,
+ "indexer": true,
  "domaine": "https://pintopierre.fr",
  "importer_depuis": "2026-03-22",
  "importer_partages": false

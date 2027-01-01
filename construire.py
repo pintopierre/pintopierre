@@ -207,6 +207,9 @@ def main():
                "../../", "actualites/", f'vignettes/{a["photo"]}' if a.get("photo") else ""))
 
     ecrire("mentions-legales/index.html", page("Mentions légales | Pierre Pinto", "Mentions légales du site de Pierre Pinto.", (R / "gabarits/mentions-legales.html").read_text("utf-8"), "../"))
+    urls = ["", "actualites/", "sur-le-terrain/"] + [f'actualites/{a["id"]}/' for a in arts]
+    ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{CONF['domaine']}/{u}</loc></url>" for u in urls) + "</urlset>")
+    ecrire("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {CONF['domaine']}/sitemap.xml\n")
     print(len(arts), "articles,", len(ici), "déplacements dans la circonscription,", len(alsace), "ailleurs en Alsace,", len(loin), "plus loin")
 
 
