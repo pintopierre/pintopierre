@@ -17,6 +17,12 @@ addEventListener('DOMContentLoaded',()=>{
     for(const[q,t]of[[Date.UTC(2027,3,11),'premier'],[Date.UTC(2027,3,25),'second']]){const n=(q-jour)/864e5;if(n<0)continue;
       r.firstChild.textContent=n||'Jour J';r.lastChild.textContent=n?`jour${n>1?'s':''} avant le ${t} tour`:`c’est le ${t} tour`;r.hidden=false;break}});
 
+  // Conseils : interventions, pour, abstention, contre
+  $('#filtre-votes')?.addEventListener('click',e=>{const b=e.target.closest('.puce');if(!b)return;const f=b.dataset.f;
+    $$('#filtre-votes .puce').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $$('#seances [data-v]').forEach(x=>x.hidden=!!f&&x.dataset.v!==f);
+    $$('#seances .inter,#seances .votes,#seances .seance').forEach(x=>x.hidden=!!f&&!x.querySelector('[data-v]:not([hidden])'))});
+
   // Actualités : thème, recherche, affichage progressif
   const grille=$('#toutes');
   if(grille){

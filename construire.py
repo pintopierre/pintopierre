@@ -63,7 +63,7 @@ def date_txt(j):
 def page(titre, desc, corps, base, actif="", image="", classe=""):
     robots = "" if CONF["indexer"] else '<meta name="robots" content="noindex">\n'
     og = f'<meta property="og:image" content="{CONF["domaine"]}/{e(image or "static/portrait.jpg")}">'
-    liens = [("actualites/", "Actualités"), ("sur-le-terrain/", "Sur le terrain"), ("presidentielle/", "Présidentielle 2027"), ("parcours/", "Parcours"), ("#contact", "Contact")]
+    liens = [("actualites/", "Actualités"), ("sur-le-terrain/", "Sur le terrain"), ("conseil-municipal/", "Conseil municipal"), ("m2a/", "m2A"), ("presidentielle/", "Présidentielle 2027"), ("parcours/", "Parcours"), ("#contact", "Contact")]
     accueil = base or "./"
     nav = "".join(f'<a href="{(accueil if h[0] == "#" else base) + h}"{" aria-current=page" if h == actif else ""}>{t}</a>' for h, t in liens)
     return f"""<!DOCTYPE html>
@@ -214,6 +214,47 @@ def campagne(base, page_dediee=False):
             + tuile("blanche", "Les pétitions", "Signez les pétitions en cours.", rn + "/petitions", "rassemblementnational.fr") + "</div>")
 
 
+BILAN = "https://heyzine.com/flip-book/771916359b.html"
+
+
+def page_conseil(c, arts):
+    """Page d'une assemblée : interventions et votes, séance par séance (data/conseils.json)."""
+    par_id = {a["id"]: a for a in arts}
+    lien = lambda i: f"../actualites/{i}/"
+    total = Counter()
+    blocs, cites = "", set()
+    for s in c["seances"]:
+        j = s["date"]
+        quand = date_txt(j) if len(j) == 10 else f"{MOIS[int(j[5:7]) - 1].capitalize()} {j[:4]}"
+        cites.add(s.get("resume"))
+        inter = ""
+        for x in s.get("interventions", []):
+            a = par_id.get(x["article"], {})
+            cites.add(x["article"])
+            total["interventions"] += 1
+            vue = f'<div class="vue"><img src="../vignettes/{e(a["photo"])}" width="960" height="720" alt="" loading="lazy">{LECTURE if video(a) else ""}</div>' if a.get("photo") else ""
+            inter += f'<li data-v="interventions">{vue}<div><h3><a href="{lien(x["article"])}">{e(x["titre"])}</a></h3><p>{e(x["texte"])}</p></div></li>'
+        votes = ""
+        for k, nom in (("pour", "Pour"), ("abstention", "Abstention"), ("contre", "Contre")):
+            l = s.get(k, [])
+            total[k] += len(l)
+            if l:
+                cites.update(x[1] for x in l if isinstance(x, list))
+                votes += f'<div class="vote {k}" data-v="{k}"><b>{nom}</b><ul>' + "".join(f'<li><a href="{lien(x[1])}">{e(x[0])}</a></li>' if isinstance(x, list) else f"<li>{e(x)}</li>" for x in l) + "</ul></div>"
+        blocs += (f'<section class="seance"><header><h2>{quand}</h2>' + (f'<p>{e(s["note"])}</p>' if s.get("note") else "") + (f'<a href="{lien(s["resume"])}">Lire ma publication</a>' if s.get("resume") else "") + "</header><div>"
+                  + (f'<ul class="inter">{inter}</ul>' if inter else "") + (f'<div class="votes">{votes}</div>' if votes else "") + "</div></section>")
+    noms = (("", "Tout"), ("interventions", "Mes interventions"), ("pour", "Votes pour"), ("abstention", "Abstentions"), ("contre", "Votes contre"))
+    puces = "".join(f'<button type="button" class="puce" data-f="{k}" aria-pressed="{str(not k).lower()}">{t}{f" ({total[k]})" if k else ""}</button>' for k, t in noms if not k or total[k])
+    der = c["seances"][0]["date"]
+    neuf = [a for a in arts if a["tri"][:10] > der and a["id"] not in cites and "bilan-municipal" not in " ".join(a["texte"]) and re.search(c["recherche"], " ".join(a["texte"]), re.I)][:3]
+    suite = f'<section class="bande"><div class="in"><h2 style="margin-bottom:32px">Publié depuis la dernière séance</h2><div class="grille">{"".join(carte_article(a, "../") for a in neuf)}</div></div></section>' if neuf else ""
+    bilan = (f'<section class="bande bilan"><div class="in"><a class="livret" href="{BILAN}" aria-label="Feuilleter le bilan municipal 2026"><img src="../static/conseils/bilan.jpg" width="921" height="1305" loading="lazy" alt="Couverture du bilan municipal 2026"></a>'
+             f'<div><h2>Le bilan municipal 2026</h2><p>Neuf mois de mandat à Mulhouse et à m2A : finances, sécurité, commerces, quartiers, propositions et votes. Le livret complet des trois élus du groupe.</p><div class="act"><a class="btn" href="{BILAN}">Feuilleter le bilan</a><a class="btn vide" href="https://www.rassemblementpourmulhouse.fr/rassemblement-pour-mulhouse-bilan-municipal-2026">Le télécharger en PDF</a></div></div></div></section>')
+    return (f'<main id="contenu"><section class="ouvre conseil"><div class="in"><div><h1>{e(c["titre"])}</h1><p>{e(c["intro"])}</p></div><img src="../static/conseils/{c["photo"]}" alt="{e(c["alt"])}"></div></section>'
+            f'<section class="bande"><div class="in"><div class="tete"><h2>Mes interventions et {c["sujet"].lower()}</h2></div><div class="filtres" id="filtre-votes" role="group" aria-label="Filtrer">{puces}</div><div id="seances">{blocs}</div>'
+            f'<p class="precision">Sélection établie à partir de mes publications et du bilan de notre groupe. Elle ne reprend pas toutes les délibérations.</p></div></section>{bilan}{suite}</main>')
+
+
 def main():
     arts = json.loads((R / "data/articles.json").read_text("utf-8"))
     for a in arts:
@@ -293,9 +334,13 @@ def main():
                f'<section class="bande" style="background:var(--voile)"><div class="in"><div class="tete"><h2>À lire aussi</h2></div><div class="grille">{"".join(carte_article(b, "../../") for b in autres)}</div></div></section></main>',
                "../../", "actualites/", f'vignettes/{a["photo"]}' if a.get("photo") else ""))
 
+    conseils = json.loads((R / "data/conseils.json").read_text("utf-8"))
+    for cle, adr in (("municipal", "conseil-municipal/"), ("m2a", "m2a/")):
+        c = conseils[cle]
+        ecrire(adr + "index.html", page(f'{c["titre"]} | Pierre Pinto', f'{c["titre"]} : les interventions et les votes de Pierre Pinto, séance par séance.', page_conseil(c, arts), "../", adr, "static/conseils/" + c["photo"]))
     ecrire("parcours/index.html", page("Mon parcours | Pierre Pinto", "Aide-soignant, conseiller municipal de Mulhouse et conseiller d’agglomération m2A : le parcours de Pierre Pinto.", (R / "gabarits/parcours.html").read_text("utf-8"), "../", "parcours/", "static/parcours/conseil.jpg"))
     ecrire("mentions-legales/index.html", page("Mentions légales | Pierre Pinto", "Mentions légales du site de Pierre Pinto.", (R / "gabarits/mentions-legales.html").read_text("utf-8"), "../"))
-    urls = ["", "actualites/", "sur-le-terrain/", "presidentielle/", "parcours/"] + (["presidentielle/programme/"] if CONF.get("programme") else []) + [f'actualites/{a["id"]}/' for a in arts]
+    urls = ["", "actualites/", "sur-le-terrain/", "presidentielle/", "parcours/", "conseil-municipal/", "m2a/"] + (["presidentielle/programme/"] if CONF.get("programme") else []) + [f'actualites/{a["id"]}/' for a in arts]
     ecrire("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{CONF['domaine']}/{u}</loc></url>" for u in urls) + "</urlset>")
     ecrire("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {CONF['domaine']}/sitemap.xml\n")
     print(len(arts), "articles,", len(ici), "déplacements dans la circonscription,", len(alsace), "ailleurs en Alsace,", len(loin), "plus loin")
