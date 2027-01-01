@@ -1,6 +1,14 @@
 {
- "indexer": true,
- "domaine": "https://pintopierre.fr",
- "importer_depuis": "2026-03-22",
- "importer_partages": false
+  "indexer": true,
+  "domaine": "https://pintopierre.fr",
+  "importer_depuis": "2026-03-22",
+  "importer_partages": false,
+  "rendez_vous": [
+    {
+      "titre": "Grand meeting à Vannes",
+      "texte": "Marine Le Pen et Jordan Bardella, samedi 16 janvier à 15 h, au Chorus, Parc des Expositions.",
+      "fin": "2027-01-16T18:00:00+01:00",
+      "lien": "https://inscription.marinelepen.com/c-5579/meeting-vannes-marine2027"
+    }
+  ]
 }

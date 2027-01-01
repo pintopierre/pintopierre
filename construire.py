@@ -1,6 +1,7 @@
 """Fabrique le site (dossier public/) à partir de data/articles.json, data/carte.json et des gabarits."""
 import json, math, re, shutil, unicodedata
 from collections import Counter
+from datetime import datetime, timezone
 from html import escape as e
 from pathlib import Path
 
@@ -166,15 +167,25 @@ def lier(p):
 
 
 def campagne(base, page_dediee=False):
-    """Module présidentielle : compte à rebours et liens vers les deux sites officiels."""
-    def liens(titre, site, l):
-        return f'<div><h3><a href="{site}">{titre}</a></h3><ul>' + "".join(f'<li><a href="{u}"><span><b>{t}</b>{d}</span>{FLECHE}</a></li>' for t, d, u in l) + "</ul></div>"
-    mlp, rn, adh = "https://marinelepen.com", "https://rassemblementnational.fr", "https://adhesions.rassemblementnational.fr"
-    suite = "" if page_dediee else f'<a class="btn" href="{base}presidentielle/">La campagne dans la 5e circonscription</a>'
-    return (f'<div class="camp"><div class="jj"><h2>{"Avec Marine Le Pen" if page_dediee else "Présidentielle 2027 avec Marine Le Pen"}</h2><p class="rebours" hidden><b></b> <span></span></p>'
-            f'<p>Premier tour le dimanche 11 avril, second tour le dimanche 25 avril.</p>{suite}</div>'
-            + liens("marinelepen.com", mlp, [("Rejoindre la campagne", "Devenir volontaire", mlp + "/aider"), ("Ses déplacements", "Réunions publiques et rendez-vous", mlp + "/deplacements"), ("Ses actualités", "Communiqués et prises de position", mlp + "/actualites"), ("Faire un don", "Sur le site de la candidate", mlp + "/don")])
-            + liens("rassemblementnational.fr", rn, [("Adhérer", "Rejoindre le Rassemblement National", adh + "/"), ("Signer une pétition", "Toutes les pétitions en cours", rn + "/petitions"), ("Communiqués", "Les positions du mouvement", rn + "/communiques"), ("Vidéos", "Discours et interventions", rn + "/videos")]) + "</div>")
+    """Mosaïque présidentielle : compte à rebours, prochain rendez-vous (config.json) et liens vers les deux sites officiels."""
+    mlp, rn = "https://marinelepen.com", "https://rassemblementnational.fr"
+
+    def tuile(classe, titre, texte, lien, site="", photo=""):
+        img = f'<img src="{base}static/campagne/{photo}.jpg" loading="lazy" alt="">' if photo else ""
+        return f'<a class="tuile {classe}{" image" if photo else ""}" href="{lien}">{img}<h3>{titre}</h3><p>{texte}</p><span class="site"><span>{site.replace("rassemblementnational", "rassemblement<wbr>national")}</span>{FLECHE}</span></a>'
+    rdv = next((r for r in CONF.get("rendez_vous", []) if datetime.fromisoformat(r["fin"]) > datetime.now(timezone.utc)), None)
+    jj = (f'<div class="tuile jj{"" if rdv else " seule"}"><div><h3>Avec Marine Le Pen</h3><p class="rebours" hidden><b></b> <span></span></p><p>Premier tour le dimanche 11 avril, second tour le dimanche 25 avril.</p></div>'
+          f'<img src="{base}static/campagne/marine-pierre.jpg" loading="lazy" alt="Marine Le Pen et Pierre Pinto"></div>')
+    ancre = ("" if page_dediee else base + "presidentielle/") + "#circo"
+    return ('<div class="mosaique">' + jj
+            + (tuile("large", e(rdv["titre"]), e(rdv["texte"]), e(rdv["lien"]), "S’inscrire", "meeting") if rdv else "")
+            + tuile("large", "Rejoindre la campagne", "Devenez volontaire pour Marine Le Pen.", mlp + "/aider", "marinelepen.com", "equipe")
+            + tuile("or", "Faire un don", "Aidez Marine Le Pen dans sa campagne.", mlp + "/don", "marinelepen.com")
+            + tuile("", "Militer dans la 5e", "Collages, marchés, tractages : rejoignez-moi.", ancre, "Près de chez vous", "collage")
+            + tuile("bleue", "Adhérer", "Rejoignez le Rassemblement National.", "https://adhesions.rassemblementnational.fr/", "rassemblementnational.fr")
+            + tuile("blanche", "Ses déplacements", "Les réunions publiques et rendez-vous à venir.", mlp + "/deplacements", "marinelepen.com")
+            + tuile("or", "Les communiqués", "Les positions du mouvement.", rn + "/communiques", "rassemblementnational.fr")
+            + tuile("blanche", "Les pétitions", "Signez les pétitions en cours.", rn + "/petitions", "rassemblementnational.fr") + "</div>")
 
 
 def main():
@@ -225,7 +236,7 @@ def main():
     ecrire("presidentielle/index.html", page("Présidentielle 2027 | Pierre Pinto", "La campagne présidentielle de Marine Le Pen dans la 5e circonscription du Haut-Rhin, avec Pierre Pinto.",
            f'<main id="contenu"><div class="bandeau" style="background-image:url(../static/paysages/mulhouse.jpg)"><div class="in"><h1>Présidentielle 2027</h1></div></div>'
            f'<section class="bande marine"><div class="in">{campagne("../", True)}</div></section>'
-           f'<section class="bande"><div class="in"><div class="ancre"><img src="../static/portrait.jpg" width="1000" height="1000" alt="Portrait de Pierre Pinto"><div><h2>La campagne dans la 5e circonscription</h2><p>Responsable RN de la 5e circonscription du Haut-Rhin, j’ai porté nos couleurs aux législatives de 2022 puis de 2024, avec une qualification au second tour et près de 33 % des suffrages.</p><p>Tractages, marchés, collages, réunions : vous voulez donner un coup de main près de chez vous ? Écrivez-moi.</p><div class="act"><a class="btn" href="mailto:pintopierre.contact@gmail.com?subject=Je%20veux%20aider%20dans%20la%205e%20circonscription">Militer à mes côtés</a><a class="btn vide" href="../sur-le-terrain/">Voir la carte du terrain</a></div></div></div></div></section>'
+           f'<section class="bande" id="circo"><div class="in"><div class="ancre"><img src="../static/portrait.jpg" width="1000" height="1000" alt="Portrait de Pierre Pinto"><div><h2>La campagne dans la 5e circonscription</h2><p>Responsable RN de la 5e circonscription du Haut-Rhin, j’ai porté nos couleurs aux législatives de 2022 puis de 2024, avec une qualification au second tour et près de 33 % des suffrages.</p><p>Tractages, marchés, collages, réunions : vous voulez donner un coup de main près de chez vous ? Écrivez-moi.</p><div class="act"><a class="btn" href="mailto:pintopierre.contact@gmail.com?subject=Je%20veux%20aider%20dans%20la%205e%20circonscription">Militer à mes côtés</a><a class="btn vide" href="../sur-le-terrain/">Voir la carte du terrain</a></div></div></div></div></section>'
            f'<section class="bande voter"><div class="in"><h2>Préparer son vote</h2><ul><li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/services-en-ligne-et-formulaires/ISE"><b>Vérifier son inscription</b><span>Votre inscription sur les listes électorales et votre bureau de vote, sur service-public.gouv.fr.</span>{FLECHE}</a></li><li><a href="https://www.maprocuration.gouv.fr/"><b>Faire une procuration</b><span>Absent le 11 ou le 25 avril ? La demande commence sur maprocuration.gouv.fr.</span>{FLECHE}</a></li></ul></div></section>'
            f'<section class="bande"><div class="in"><div class="tete"><h2>Mes actualités de campagne</h2><a class="btn vide" href="../actualites/#national">Toute l’actualité nationale</a></div><div class="grille">{"".join(carte_article(a, "../") for a in suivi)}</div></div></section></main>',
            "../", "presidentielle/"))
