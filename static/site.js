@@ -5,13 +5,10 @@ addEventListener('DOMContentLoaded',()=>{
   menu?.addEventListener('click',()=>{menu.setAttribute('aria-expanded',nav.classList.toggle('ouvert'))});
   nav?.addEventListener('click',()=>{nav.classList.remove('ouvert');menu.setAttribute('aria-expanded',false)});
 
-  // Ouverture : les paysages défilent une fois, puis on choisit sa commune
-  const vues=$$('.paysages img'),choix=$$('.choix button');
-  if(vues.length){
-    let k=0,t;const va=n=>{k=n;vues[n].loading='eager';vues.forEach((v,i)=>v.classList.toggle('actif',i===n));choix.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))};
-    choix.forEach((b,i)=>b.addEventListener('click',()=>{clearInterval(t);va(i)}));
-    if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(()=>{va((k+1)%vues.length);if(!k)clearInterval(t)},6000);
-  }
+  // Vidéos : le lecteur Facebook ne se charge qu'au clic
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-video]');if(!b)return;
+    const f=document.createElement('iframe');f.title='Vidéo Facebook';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
+    f.src='https://www.facebook.com/plugins/video.php?show_text=false&autoplay=true&width='+Math.round(b.clientWidth)+'&href='+encodeURIComponent(b.dataset.video);b.replaceWith(f)});
 
   // Jours restants avant chaque tour (heure de Paris)
   $$('.rebours').forEach(r=>{const[a,m,d]=new Intl.DateTimeFormat('fr-CA',{timeZone:'Europe/Paris'}).format(new Date()).split('-').map(Number),jour=Date.UTC(a,m-1,d);

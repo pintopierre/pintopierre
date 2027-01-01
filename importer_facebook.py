@@ -13,13 +13,7 @@ R = Path(__file__).parent
 API = "https://graph.facebook.com/v27.0/me/posts"
 CHAMPS = "id,message,created_time,full_picture,permalink_url,status_type,parent_id"
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
-THEMES = [
-    ("m2A", ["m2a", "agglomération", "conseil d'agglo", "conseil d’agglo"]),
-    ("Santé", ["santé", "hôpital", "soignant", "urgences", "médecin"]),
-    ("Sécurité", ["sécurité", "police", "policier", "agression", "forces de l'ordre", "forces de l’ordre", "délinquance"]),
-    ("Mulhouse", ["mulhouse", "mulhousien"]),
-    ("Alsace", ["alsac", "colmar", "haguenau", "eguisheim", "haut-rhin", "strasbourg", "circo", "zillisheim", "brunstatt"]),
-]
+COMMUNES = r"zillisheim|brunstatt|didenheim|rixheim|riedisheim|habsheim|eschentzwiller|zimmersheim|bruebach|flaxlanden|heimsbrunn|galfingue|morschwiller"
 
 
 def appeler(url, cle=None):
@@ -29,16 +23,27 @@ def appeler(url, cle=None):
 
 
 def theme(titre, texte):
-    """Thème cité dans le titre, sinon au moins deux fois dans le texte, sinon simple mention d'un lieu."""
-    def nb(mots, t):
-        return sum(len(re.findall(r"\b" + re.escape(m), t.lower())) for m in mots)
-    for n, mots in THEMES:
-        if nb(mots, titre):
-            return n
-    for n, mots in THEMES:
-        if nb(mots, texte) >= 2:
-            return n
-    return next((n for n, mots in THEMES if n in ("Mulhouse", "Alsace") and nb(mots, texte)), "National")
+    """Un seul thème par article. Les mots-dièse de fin de publication ne comptent pas."""
+    t = re.sub(r"(?:\s*#\w+)+\s*$", "", texte).lower()
+    ti = titre.lower()
+
+    def y(motif, ou=t):
+        return re.search(motif, ou)
+    if y(r"m2a|conseil d.agglom", ti) or y(r"conseil d.agglom") and not y("conseil municipal"):
+        return "m2A"
+    if y(r"santé|hôpital|cancer|ambulanc|centres? de soins|protoxyde|octobre rose", ti) or y(r"cancer|protoxyde|ambulancier|centres? de soins"):
+        return "Santé"
+    if y(r"violence|policier|police|agression|cambriolage|chaos|délinquance|incendi", ti) and not y(r"assemblée nationale|marinelepen"):
+        return "Sécurité"
+    if y(COMMUNES) or y(r"5\s?(?:e|ᵉ|ème)\s+circonscription|notre circonscription") or y("becht", ti) and not y("présidentielle|candidat"):
+        return "5e circonscription"
+    if y("mulhous") and not (y("marinelepen|adhesions") and not y("mulhous", ti)):
+        return "Mulhouse"
+    if y(r"alsac|colmar|haguenau|eguisheim|haut-rhin|strasbourg|wittelsheim|masevaux|grand est"):
+        return "Alsace"
+    if y("conseil municipal"):
+        return "Mulhouse"
+    return "National"
 
 
 def titre(message):
@@ -104,6 +109,30 @@ def convertir(post, pris):
             "source": "facebook", "fb": post["id"]}
 
 
+def completer_videos(arts, cle):
+    """Repère la vidéo des publications qui mélangent photos et vidéos (les autres ont un lien /reel/)."""
+    reste = {a["fb"]: a for a in arts if a.get("fb") and "video" not in a}
+    url = API + "?" + urllib.parse.urlencode({"fields": "id,attachments{media_type,target{id},subattachments{media_type,target{id}}}", "limit": 50})
+    try:
+        for _ in range(12):
+            if not reste:
+                break
+            rep = json.loads(appeler(url, cle))
+            for p in rep["data"]:
+                a = reste.pop(p["id"], None)
+                if a is None:
+                    continue
+                pieces = [x for m in p.get("attachments", {}).get("data", []) for x in [m] + m.get("subattachments", {}).get("data", [])]
+                a["video"] = next((x["target"]["id"] for x in pieces if str(x.get("media_type", "")).startswith("video") and x.get("target", {}).get("id")), "")
+            suite = rep.get("paging", {}).get("cursors", {}).get("after")
+            if not suite or not rep.get("paging", {}).get("next"):
+                break
+            url = re.sub(r"&after=.*", "", url) + "&after=" + urllib.parse.quote(suite)
+        print(sum(1 for a in arts if a.get("video")), "publication(s) avec vidéo")
+    except (urllib.error.HTTPError, KeyError, ValueError) as err:
+        print("Vidéos non complétées :", type(err).__name__, getattr(err, "code", ""))
+
+
 def main():
     cle = os.environ.get("FB_PAGE_TOKEN", "").strip()
     if not cle:
@@ -136,8 +165,9 @@ def main():
         if p.get("parent_id") and not conf["importer_partages"]:
             continue
         nouveaux.append(convertir(p, pris))
-    if nouveaux:
-        chemin.write_text(json.dumps(nouveaux + arts, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    arts = nouveaux + arts
+    completer_videos(arts, cle)
+    chemin.write_text(json.dumps(arts, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(len(nouveaux), "nouvelle(s) publication(s)")
 
 

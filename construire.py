@@ -83,9 +83,20 @@ def page(titre, desc, corps, base, actif="", image="", classe=""):
 """
 
 
+def video(a):
+    """Adresse Facebook de la vidéo de l'article, s'il y en a une."""
+    m = re.search(r"facebook\.com/(?:reel|[^/]+/videos)/(\d+)|fb\.watch/[\w-]+", a.get("lien") or "")
+    if m:
+        return a["lien"]
+    return f'https://www.facebook.com/PierrePinto68/videos/{a["video"]}/' if a.get("video") else ""
+
+
+LECTURE = '<span class="lecture" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span>'
+
+
 def carte_article(a, base, une=False):
     if a.get("photo"):
-        vue = f'<div class="vue"><img src="{base}vignettes/{e(a["photo"])}" width="960" height="720" alt=""{"" if une else " loading=lazy"}></div>'
+        vue = f'<div class="vue"><img src="{base}vignettes/{e(a["photo"])}" width="960" height="720" alt=""{"" if une else " loading=lazy"}>{LECTURE if video(a) else ""}</div>'
     else:
         vue = f'<div class="vue sans"><span>{e(a["theme"])}</span></div>'
     return (f'<article class="art-c{" une" if une else ""}" data-theme="{e(a["theme"])}">{vue}<div class="corps"><div class="meta"><b>{e(a["theme"])}</b><span>{e(a["date"] or "")}</span></div>'
@@ -226,7 +237,8 @@ def main():
 
     # Toutes les actualités
     themes = ["Tout"] + [t for t, _ in Counter(a["theme"] for a in arts).most_common()]
-    boutons = "".join(f'<button type="button" class="puce" data-t="{e(t)}" aria-pressed="{str(t == "Tout").lower()}">{e(t)}</button>' for t in themes)
+    nombre = Counter(a["theme"] for a in arts)
+    boutons = "".join(f'<button type="button" class="puce" data-t="{e(t)}" aria-pressed="{str(t == "Tout").lower()}">{e(t)} ({nombre[t] or len(arts)})</button>' for t in themes)
     ecrire("actualites/index.html", page("Actualités | Pierre Pinto", "Toutes les actualités de Pierre Pinto.",
            f'<main id="contenu"><div class="bandeau" style="background-image:url(../static/paysages/habsheim.jpg)"><div class="in"><h1>Actualités</h1></div></div><div class="bande haut"><div class="in"><div class="filtres" id="themes" role="group" aria-label="Filtrer les actualités">{boutons}<input id="cherche" type="search" placeholder="Rechercher" aria-label="Rechercher dans les actualités"></div>'
            f'<div id="national" hidden>{campagne("../")}</div><div class="grille" id="toutes">{"".join(carte_article(a, "../") for a in arts)}</div><p class="rien" id="rien" hidden>Aucune actualité ne correspond à cette recherche.</p><div class="centre"><button type="button" class="btn vide" id="plus" hidden style="background:none;border:0;font:600 17px Figtree,sans-serif;cursor:pointer">Afficher plus</button></div></div></div></main>', "../", "actualites/"))
@@ -243,13 +255,18 @@ def main():
 
     for i, a in enumerate(arts):
         img = f'<img class="photo" src="../../photos/{e(a["photo"])}" alt="">' if a.get("photo") else ""
+        vid = video(a)
+        if vid:
+            w, h = Image.open(R / "data/photos" / a["photo"]).size if a.get("photo") else (720, 1280)
+            fond = f'<img src="../../photos/{e(a["photo"])}" alt="">' if a.get("photo") else ""
+            img = f'<div class="video{" haute" if h > w * 1.1 else ""}" style="aspect-ratio:{w}/{h};--r:{w / h:.3f}"><button type="button" data-video="{e(vid)}">{fond}{LECTURE}<span class="dire">Lire la vidéo</span></button></div>'
         lien, nom = (a["lien"], "Voir la publication sur Facebook" if a["source"] == "facebook" else "Voir la vidéo sur Facebook") if a.get("lien") else (FB, "Voir ma Page Facebook")
         lieux = [l for l in (a.get("etape") or {}).get("lieux", []) if l in CIRCO]
         lieux = f'<div class="lieux">{"".join(f"""<a href="../../sur-le-terrain/#{slug(l)}">{e(l)} sur la carte</a>""" for l in lieux)}</div>' if lieux else ""
         autres = [b for b in arts[i + 1:] + arts[:i] if b["theme"] == a["theme"]][:3]
         ecrire(f'actualites/{a["id"]}/index.html', page(a["titre"] + " | Pierre Pinto", resume(a, 155),
-               f'<main id="contenu"><article class="bande" style="padding-top:32px"><div class="art"><a class="retour" href="../">Toutes les actualités</a><h1>{e(a["titre"])}</h1><div class="meta" style="margin-bottom:28px"><b>{e(a["theme"])}</b><span>{e(a["date"] or "")}</span></div>{img}{lieux}'
-               f'{"".join(f"<p>{lier(p)}</p>" for p in a["texte"])}<a class="btn" href="{e(lien)}">{nom}</a></div></article>'
+               f'<main id="contenu"><article class="bande" style="padding-top:32px"><div class="art"><a class="retour" href="../">Toutes les actualités</a><h1>{e(a["titre"])}</h1><div class="meta" style="margin-bottom:28px"><b>{e(a["theme"])}</b><span>{e(a["date"] or "")}</span></div><div class="{"cote" if "video haute" in img else ""}">{img}<div>{"" if "video haute" in img else lieux}'
+               f'{"".join(f"<p>{lier(p)}</p>" for p in a["texte"])}{lieux if "video haute" in img else ""}<a class="{"discret" if vid else "btn"}" href="{e(lien)}">{nom}</a></div></div></div></article>'
                f'<section class="bande" style="background:var(--voile)"><div class="in"><div class="tete"><h2>À lire aussi</h2></div><div class="grille">{"".join(carte_article(b, "../../") for b in autres)}</div></div></section></main>',
                "../../", "actualites/", f'vignettes/{a["photo"]}' if a.get("photo") else ""))
 
